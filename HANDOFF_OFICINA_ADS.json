@@ -2,10 +2,19 @@
   "repo_canonico": "eliaspereira77-sudo/sousa20",
   "branch": "main",
   "quem_comanda": "Elias",
-  "estado": "AGUARDANDO_RUNNER_LOCAL",
+  "estado": "LIBERADA_PARA_EXECUCAO",
   "tarefa_pendente": {
     "id": "TASK-TREINO-ID-002",
     "status": "PENDENTE",
+    "estado": "LIBERADA_PARA_EXECUCAO",
+    "base": "742b419",
+    "instrucao_execucao": [
+      "1 soldar prompt fixo+EX01-10 ads_server.py dentro SOUSA_2.0_PRODUCAO",
+      "2 reiniciar servidor 8765",
+      "3 ajustar ads_runner_auto.py repo sousa20 raiz SOUSA_2.0_PRODUCAO",
+      "4 retestar identidade quem comanda/papel/tarefa masculino",
+      "5 prova commit_sha sha256 telemetry resposta literal"
+    ],
     "maquina": "DESKTOP-MQDG3GM",
     "agente": "AGENTE_ADS",
     "tipo": "PROMPT_SISTEMA",

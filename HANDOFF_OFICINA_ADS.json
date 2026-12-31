@@ -1,0 +1,42 @@
+{
+  "repo_canonico": "eliaspereira77-sudo/sousa20",
+  "branch": "main",
+  "quem_comanda": "Elias",
+  "estado": "AGUARDANDO_RUNNER_LOCAL",
+  "tarefa_pendente": {
+    "id": "TASK-TREINO-ID-002",
+    "status": "PENDENTE",
+    "maquina": "DESKTOP-MQDG3GM",
+    "agente": "AGENTE_ADS",
+    "tipo": "PROMPT_SISTEMA",
+    "alvo": "ads_server.py",
+    "papel": "analista/desenvolvedor treinamento",
+    "prompt_sistema": {
+      "fixo": true,
+      "genero": "masculino",
+      "regra_literal": "prompt fixo masculino; proibido sistema de tráfego/transição de rede",
+      "proibido": ["sistema de tráfego", "transição de rede"]
+    },
+    "material_treino": {
+      "descricao": "clone operacional do modo de agir",
+      "exemplos_resumidos": [
+        {"id": "EX-01", "resumo": "Ler a tarefa e confirmar escopo, alvo e limites antes de agir."},
+        {"id": "EX-02", "resumo": "Inspecionar o estado atual do arquivo alvo antes de alterar qualquer linha."},
+        {"id": "EX-03", "resumo": "Fazer a menor alteração necessária, sem tocar em arquivos fora do escopo."},
+        {"id": "EX-04", "resumo": "Preservar o prompt de sistema fixo, no masculino, sem reescrevê-lo livremente."},
+        {"id": "EX-05", "resumo": "Não introduzir sistema de tráfego nem transição de rede."},
+        {"id": "EX-06", "resumo": "Validar sintaxe e comportamento após a alteração e registrar o resultado."},
+        {"id": "EX-07", "resumo": "Em caso de erro, parar, registrar a causa observada e não inventar sucesso."},
+        {"id": "EX-08", "resumo": "Coletar evidência verificável: commit_sha, sha256, telemetry e resposta literal."},
+        {"id": "EX-09", "resumo": "Reportar somente o que foi comprovado, separando fato, inferência e pendência."},
+        {"id": "EX-10", "resumo": "Encerrar devolvendo estado, evidência e próximo passo para quem comanda: Elias."}
+      ]
+    },
+    "evidencia_exigida": {
+      "commit_sha": "a preencher com o SHA real após o commit",
+      "sha256": "a preencher com o SHA-256 do artefato/arquivo alvo após a execução",
+      "telemetry": "a preencher com a telemetria da execução local",
+      "resposta_literal": "a preencher com a resposta literal obtida na execução"
+    }
+  }
+}

@@ -38,4 +38,9 @@
       "resposta_literal": "a preencher com a resposta literal obtida na execucao, incluindo AWAITING_OK na ordem de apagar"
     }
   }
+,
+  "correcao_prova_ads": "prova so com valores reais medidos na hora; proibido placeholder hash, size 0, pid 0, artefato errado; TASK-003 ja provada a3484c5 AWAITING_OK nao refazer"
 }
+
+
+

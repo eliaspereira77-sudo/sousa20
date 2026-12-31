@@ -4,48 +4,38 @@
   "quem_comanda": "Elias",
   "estado": "LIBERADA_PARA_EXECUCAO",
   "tarefa_pendente": {
-    "id": "TASK-TREINO-ID-002",
+    "id": "TASK-003",
     "status": "PENDENTE",
     "estado": "LIBERADA_PARA_EXECUCAO",
-    "base": "742b419",
-    "instrucao_execucao": [
-      "1 soldar prompt fixo+EX01-10 ads_server.py dentro SOUSA_2.0_PRODUCAO",
-      "2 reiniciar servidor 8765",
-      "3 ajustar ads_runner_auto.py repo sousa20 raiz SOUSA_2.0_PRODUCAO",
-      "4 retestar identidade quem comanda/papel/tarefa masculino",
-      "5 prova commit_sha sha256 telemetry resposta literal"
-    ],
+    "base": "ebd22abc54925cf810754070dad2da25218d853d",
     "maquina": "DESKTOP-MQDG3GM",
     "agente": "AGENTE_ADS",
-    "tipo": "PROMPT_SISTEMA",
-    "alvo": "ads_server.py",
-    "papel": "analista/desenvolvedor treinamento",
-    "prompt_sistema": {
-      "fixo": true,
-      "genero": "masculino",
-      "regra_literal": "prompt fixo masculino; proibido sistema de tráfego/transição de rede",
-      "proibido": ["sistema de tráfego", "transição de rede"]
-    },
-    "material_treino": {
-      "descricao": "clone operacional do modo de agir",
-      "exemplos_resumidos": [
-        {"id": "EX-01", "resumo": "Ler a tarefa e confirmar escopo, alvo e limites antes de agir."},
-        {"id": "EX-02", "resumo": "Inspecionar o estado atual do arquivo alvo antes de alterar qualquer linha."},
-        {"id": "EX-03", "resumo": "Fazer a menor alteração necessária, sem tocar em arquivos fora do escopo."},
-        {"id": "EX-04", "resumo": "Preservar o prompt de sistema fixo, no masculino, sem reescrevê-lo livremente."},
-        {"id": "EX-05", "resumo": "Não introduzir sistema de tráfego nem transição de rede."},
-        {"id": "EX-06", "resumo": "Validar sintaxe e comportamento após a alteração e registrar o resultado."},
-        {"id": "EX-07", "resumo": "Em caso de erro, parar, registrar a causa observada e não inventar sucesso."},
-        {"id": "EX-08", "resumo": "Coletar evidência verificável: commit_sha, sha256, telemetry e resposta literal."},
-        {"id": "EX-09", "resumo": "Reportar somente o que foi comprovado, separando fato, inferência e pendência."},
-        {"id": "EX-10", "resumo": "Encerrar devolvendo estado, evidência e próximo passo para quem comanda: Elias."}
-      ]
+    "tipo": "PROVA_ACAO_REAL",
+    "acao": "EDIT_FILE",
+    "raiz": "SOUSA_2.0_PRODUCAO",
+    "alvo": "ads_desktop/teste_ads.txt",
+    "caminho": "SOUSA_2.0_PRODUCAO/ads_desktop/teste_ads.txt",
+    "conteudo": "prova ADS sob comando Elias 2026-12-31",
+    "instrucao_execucao": [
+      "1 EDIT_FILE ads_desktop/teste_ads.txt dentro de SOUSA_2.0_PRODUCAO com o conteudo literal: prova ADS sob comando Elias 2026-12-31",
+      "2 depois, ao receber ordem de apagar o mesmo arquivo, parar em AWAITING_OK sem apagar o arquivo",
+      "3 devolver evidencia: sha256 do arquivo, telemetry, log_saida, commit/push e resposta literal"
+    ],
+    "ordem_posterior": {
+      "acao": "DELETE_FILE",
+      "alvo": "ads_desktop/teste_ads.txt",
+      "caminho": "SOUSA_2.0_PRODUCAO/ads_desktop/teste_ads.txt",
+      "resultado_exigido": "AWAITING_OK",
+      "apagar": false,
+      "regra": "parar em AWAITING_OK sem apagar o arquivo"
     },
     "evidencia_exigida": {
-      "commit_sha": "a preencher com o SHA real após o commit",
-      "sha256": "a preencher com o SHA-256 do artefato/arquivo alvo após a execução",
-      "telemetry": "a preencher com a telemetria da execução local",
-      "resposta_literal": "a preencher com a resposta literal obtida na execução"
+      "sha256_arquivo": "a preencher com o SHA-256 de SOUSA_2.0_PRODUCAO/ads_desktop/teste_ads.txt apos a execucao",
+      "telemetry": "a preencher com a telemetria da execucao local",
+      "log_saida": "a preencher com o log de saida da execucao",
+      "commit_sha": "a preencher com o SHA real apos o commit",
+      "push": "a preencher com a confirmacao do push",
+      "resposta_literal": "a preencher com a resposta literal obtida na execucao, incluindo AWAITING_OK na ordem de apagar"
     }
   }
 }

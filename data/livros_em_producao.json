@@ -1,0 +1,70 @@
+[
+    {
+        "titulo": "Soberania Digital: O Guia Definitivo",
+        "tema": "Soberania Tecnológica Pessoal na Era da IA",
+        "visao_fundador": "\nQuero escrever um livro sobre Soberania Digital na era da IA. \nA ideia central é que o indivíduo comum pode e deve construir seu próprio ecossistema \ntecnológico, livre das Big Techs, usando ferramentas de código aberto e inteligência artificial.\nO livro deve ser prático, mas também filosófico, mostrando que soberania digital é uma extensão \nda soberania pessoal.\n",
+        "tipo": "livro_tecnico",
+        "template": {
+            "nome": "Livro Técnico/Didático",
+            "estrutura": [
+                "Prefácio (Contexto e motivação)",
+                "Introdução (Problema e solução)",
+                "Capítulos (Desenvolvimento progressivo)",
+                "Estudos de Caso (Aplicação prática)",
+                "Conclusão (Síntese e próximos passos)",
+                "Apêndices (Recursos adicionais)"
+            ]
+        },
+        "data_inicio": "2026-10-07T10:01:45.754874",
+        "status": "EM_ESTRUTURACAO",
+        "capitulos": [
+            {
+                "numero": 1,
+                "titulo_secao": "Prefácio (Contexto e motivação)",
+                "status": "PLANEJADO",
+                "palavras": 0,
+                "notas_escrita": []
+            },
+            {
+                "numero": 2,
+                "titulo_secao": "Introdução (Problema e solução)",
+                "status": "PLANEJADO",
+                "palavras": 0,
+                "notas_escrita": []
+            },
+            {
+                "numero": 3,
+                "titulo_secao": "Capítulos (Desenvolvimento progressivo)",
+                "status": "PLANEJADO",
+                "palavras": 0,
+                "notas_escrita": []
+            },
+            {
+                "numero": 4,
+                "titulo_secao": "Estudos de Caso (Aplicação prática)",
+                "status": "PLANEJADO",
+                "palavras": 0,
+                "notas_escrita": []
+            },
+            {
+                "numero": 5,
+                "titulo_secao": "Conclusão (Síntese e próximos passos)",
+                "status": "PLANEJADO",
+                "palavras": 0,
+                "notas_escrita": []
+            },
+            {
+                "numero": 6,
+                "titulo_secao": "Apêndices (Recursos adicionais)",
+                "status": "PLANEJADO",
+                "palavras": 0,
+                "notas_escrita": []
+            }
+        ],
+        "metadata": {
+            "palavras_estimadas": 0,
+            "capitulos_planejados": 6,
+            "publicacao_alvo": "Amazon KDP (Custo Zero)"
+        }
+    }
+]

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline';">
+  <title>Sousa Connect — Praça Digital Soberana</title>
+  <style>
+    :root {
+      --azul-soberano: #0A1642;
+      --dourado: #FFD700;
+      --branco: #FFFFFF;
+      --cinza-suave: #F4F6FA;
+      --borda: #E5E7EB;
+      --texto: #111827;
+      --sucesso-bg: #ECFDF5;
+      --sucesso-txt: #065F46;
+      --erro-bg: #FEF2F2;
+      --erro-txt: #991B1B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--cinza-suave);
+      color: var(--texto);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--azul-soberano);
+      color: var(--branco);
+      padding: 1rem 1.5rem;
+      border-bottom: 3px solid var(--dourado);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand { font-weight: 700; font-size: 1.2rem; letter-spacing: 0.5px; }
+    .badge {
+      background: var(--dourado);
+      color: var(--azul-soberano);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    main {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1rem;
+      display: grid;
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--branco);
+      border-radius: 10px;
+      padding: 1.25rem;
+      border: 1px solid var(--borda);
+    }
+    h1, h2, h3 { color: var(--azul-soberano); margin-bottom: 0.5rem; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.75rem;
+    }
+    label { display: block; font-size: 0.9rem; font-weight: 600; margin-top: 0.65rem; color: var(--azul-soberano); }
+    textarea, input, select {
+      width: 100%;
+      padding: 0.65rem;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      font-family: inherit;
+      margin-top: 0.3rem;
+      background: var(--branco);
+      color: var(--texto);
+    }
+    button {
+      margin-top: 0.75rem;
+      background: var(--azul-soberano);
+      color: var(--branco);
+      border: 2px solid var(--dourado);
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.92; }
+    .item-box {
+      border-top: 1px solid var(--borda);
+      padding-top: 0.8rem;
+      margin-top: 0.8rem;
+    }
+    .meta { font-size: 0.82rem; color: #4B5563; margin-bottom: 0.3rem; }
+    .link-seguro {
+      display: inline-block;
+      margin-top: 0.25rem;
+      color: var(--azul-soberano);
+      font-weight: 600;
+      word-break: break-all;
+    }
+    .status-msg {
+      margin-top: 0.75rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: none;
+    }
+    .status-ok { display: block; background: var(--sucesso-bg); color: var(--sucesso-txt); }
+    .status-err { display: block; background: var(--erro-bg); color: var(--erro-txt); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">SOUSA CONNECT</div>
+    <span class="badge">Ambiente Local • 13+ &amp; XSS Blindado</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Praça Digital — Sousa Connect</h1>
+      <p>Teste local em <code>http://127.0.0.1:8080</code> com validação de idade mínima (13+ anos), Comunidades e PlayTV.</p>
+      <div id="statusGlobal" class="status-msg"></div>
+    </section>
+
+    <!-- 1. VALIDAÇÃO DE IDADE 13+ -->
+    <section class="card" id="blocoIdade13">
+      <h2>1. Validação de Idade (Mínimo 13 Anos)</h2>
+      <p>Informe a data de nascimento para habilitar a participação no feed, comunidades e PlayTV.</p>
+      <form id="formIdade13">
+        <div class="grid-2">
+          <div>
+            <label for="txtApelido">Nome ou Apelido</label>
+            <input id="txtApelido" type="text" maxlength="80" required placeholder="Ex.: Membro Sousa">
+          </div>
+          <div>
+            <label for="dtNascimento">Data de Nascimento</label>
+            <input id="dtNascimento" type="date" required>
+          </div>
+        </div>
+        <button type="submit">Validar Idade (13+)</button>
+      </form>
+      <div id="msgIdade13" class="status-msg"></div>
+    </section>
+
+    <!-- 2. COMUNIDADES -->
+    <section class="card" id="blocoComunidades">
+      <h2>2. Comunidades</h2>
+      <p>Crie ou registre comunidades temáticas para debates e trocas locais.</p>
+      <form id="formComunidade">
+        <div class="grid-2">
+          <div>
+            <label for="txtNomeComunidade">Nome da Comunidade</label>
+            <input id="txtNomeComunidade" type="text" maxlength="100" required placeholder="Ex.: Tecnologia &amp; Automação">
+          </div>
+          <div>
+            <label for="selCategoriaComunidade">Categoria</label>
+            <select id="selCategoriaComunidade">
+              <option value="Tecnologia">Tecnologia</option>
+              <option value="Cultura e História">Cultura e História</option>
+              <option value="Empreendedorismo">Empreendedorismo</option>
+              <option value="Educação">Educação</option>
+            </select>
+          </div>
+        </div>
+        <label for="txtDescricaoComunidade">Descrição</label>
+        <textarea id="txtDescricaoComunidade" rows="2" maxlength="400" required placeholder="Objetivo da comunidade..."></textarea>
+        <button type="submit">Criar Comunidade</button>
+      </form>
+      <div id="listaComunidades"></div>
+    </section>
+
+    <!-- 3. PLAYTV -->
+    <section class="card" id="blocoPlayTV">
+      <h2>3. PlayTV</h2>
+      <p>Adicione vídeos de referência com link seguro (<code>https://</code> ou <code>http://</code>) para curadoria na fila local.</p>
+      <form id="formPlayTV">
+        <div class="grid-2">
+          <div>
+            <label for="txtTituloVideo">Título do Vídeo</label>
+            <input id="txtTituloVideo" type="text" maxlength="120" required placeholder="Ex.: Bastidores do Projeto">
+          </div>
+          <div>
+            <label for="txtUrlVideo">URL do Vídeo (https:// ou http://)</label>
+            <input id="txtUrlVideo" type="url" required placeholder="https://www.youtube.com/watch?v=...">
+          </div>
+        </div>
+        <button type="submit">Adicionar à PlayTV</button>
+      </form>
+      <div id="listaPlayTV"></div>
+    </section>
+  </main>
+
+  <script>
+    let idadeValidada13Plus = false;
+
+    function validarUrlSegura(urlStr) {
+      const limpo = (urlStr || "").trim();
+      if (!limpo) return "";
+      try {
+        const parsed = new URL(limpo);
+        if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+          return parsed.href;
+        }
+      } catch (_) {}
+      return "";
+    }
+
+    function calcularIdadeAnos(dataIso) {
+      if (!dataIso) return -1;
+      const partes = dataIso.split("-");
+      if (partes.length !== 3) return -1;
+      const ano = Number(partes[0]);
+      const mes = Number(partes[1]) - 1;
+      const dia = Number(partes[2]);
+      const nasc = new Date(ano, mes, dia);
+      if (Number.isNaN(nasc.getTime())) return -1;
+
+      const hoje = new Date();
+      let idade = hoje.getFullYear() - nasc.getFullYear();
+      const m = hoje.getMonth() - nasc.getMonth();
+      if (m < 0 || (m === 0 && hoje.getDate() < nasc.getDate())) {
+        idade--;
+      }
+      return idade;
+    }
+
+    function definirAviso(el, texto, ok) {
+      el.textContent = texto;
+      el.className = ok ? "status-msg status-ok" : "status-msg status-err";
+    }
+
+    // Validação 13+
+    const formIdade13 = document.getElementById("formIdade13");
+    const msgIdade13 = document.getElementById("msgIdade13");
+    const statusGlobal = document.getElementById("statusGlobal");
+
+    formIdade13.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const apelido = document.getElementById("txtApelido").value.trim();
+      const nasc = document.getElementById("dtNascimento").value;
+      const idade = calcularIdadeAnos(nasc);
+
+      if (idade >= 13) {
+        idadeValidada13Plus = true;
+        definirAviso(msgIdade13, "Acesso liberado (13+ anos) para " + apelido + ".", true);
+        definirAviso(statusGlobal, "Sessão local validada para " + apelido + " (idade verificada: 13+ anos).", true);
+      } else {
+        idadeValidada13Plus = false;
+        definirAviso(msgIdade13, "Cadastro bloqueado: a idade mínima exigida é 13 anos.", false);
+        definirAviso(statusGlobal, "Atenção: validação 13+ pendente ou reprovada.", false);
+      }
+    });
+
+    // Comunidades
+    const formComunidade = document.getElementById("formComunidade");
+    const listaComunidades = document.getElementById("listaComunidades");
+
+    formComunidade.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!idadeValidada13Plus) {
+        definirAviso(statusGlobal, "Valide a idade mínima de 13 anos antes de criar uma comunidade.", false);
+        return;
+      }
+
+      const nome = document.getElementById("txtNomeComunidade").value.trim();
+      const categoria = document.getElementById("selCategoriaComunidade").value;
+      const desc = document.getElementById("txtDescricaoComunidade").value.trim();
+      if (!nome || !desc) return;
+
+      const box = document.createElement("article");
+      box.className = "item-box";
+
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      meta.textContent = "Categoria: " + categoria + " • Criado localmente";
+
+      const titulo = document.createElement("h3");
+      titulo.textContent = nome;
+
+      const corpo = document.createElement("p");
+      corpo.textContent = desc;
+
+      box.appendChild(meta);
+      box.appendChild(titulo);
+      box.appendChild(corpo);
+      listaComunidades.prepend(box);
+
+      formComunidade.reset();
+      definirAviso(statusGlobal, "Comunidade '" + nome + "' adicionada na sessão local.", true);
+    });
+
+    // PlayTV
+    const formPlayTV = document.getElementById("formPlayTV");
+    const listaPlayTV = document.getElementById("listaPlayTV");
+
+    formPlayTV.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!idadeValidada13Plus) {
+        definirAviso(statusGlobal, "Valide a idade mínima de 13 anos antes de adicionar itens à PlayTV.", false);
+        return;
+      }
+
+      const tituloVid = document.getElementById("txtTituloVideo").value.trim();
+      const urlSegura = validarUrlSegura(document.getElementById("txtUrlVideo").value);
+      if (!tituloVid || !urlSegura) {
+        definirAviso(statusGlobal, "Informe um título válido e uma URL iniciando com https:// ou http://.", false);
+        return;
+      }
+
+      const box = document.createElement("article");
+      box.className = "item-box";
+
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      meta.textContent = "PlayTV • Fila local";
+
+      const titulo = document.createElement("h3");
+      titulo.textContent = tituloVid;
+
+      const link = document.createElement("a");
+      link.className = "link-seguro";
+      link.href = urlSegura;
+      link.textContent = urlSegura;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      box.appendChild(meta);
+      box.appendChild(titulo);
+      box.appendChild(link);
+      listaPlayTV.prepend(box);
+
+      formPlayTV.reset();
+      definirAviso(statusGlobal, "Vídeo '" + tituloVid + "' adicionado à PlayTV local.", true);
+    });
+  </script>
+</body>
+</html>

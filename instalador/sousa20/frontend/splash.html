@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOUSA 2.0 — Holding Familiar Sousa</title>
+<style>
+  :root {
+    --azul-marinho: #0A1F44;
+    --ouro-soberano: #D4AF37;
+    --branco-radiante: #FFFFFF;
+    --verde-lima: #CAFF42;
+    --azul-profundo: #050508;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body, html {
+    width: 100%; height: 100%; overflow: hidden;
+    background: radial-gradient(circle at center, var(--azul-marinho) 0%, var(--azul-profundo) 100%);
+    font-family: 'Georgia', serif;
+  }
+  .splash-container {
+    position: relative; width: 100%; height: 100%;
+    display: flex; justify-content: center; align-items: center;
+  }
+  .cena { position: relative; width: 100%; height: 100%; }
+  
+  /* PASSO 1: Brilho Inicial */
+  .brilho {
+    position: absolute; top: 50%; left: 50%;
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--ouro-soberano);
+    box-shadow: 0 0 50px 20px rgba(212, 175, 55, 0.8);
+    opacity: 0;
+    animation: brilhoPulse 1.5s ease-out forwards;
+  }
+  @keyframes brilhoPulse {
+    0% { opacity: 0; transform: scale(0.5); }
+    50% { opacity: 1; transform: scale(2); }
+    100% { opacity: 0; transform: scale(50); }
+  }
+
+  /* PASSO 2: Gigante DAILEON */
+  .gigante {
+    position: absolute; top: 15%; width: 220px; height: 420px;
+    opacity: 0;
+    animation: giganteSurge 3s ease-out 1s forwards;
+  }
+  @keyframes giganteSurge {
+    0% { opacity: 0; transform: scale(0.3) translateY(100px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  /* PASSO 3-6: Avatar do Fundador */
+  .avatar {
+    position: absolute; top: 45%; width: 90px; height: 130px;
+    opacity: 0;
+    animation: avatarJornada 6s ease-in-out 3s forwards;
+  }
+  @keyframes avatarJornada {
+    0% { opacity: 0; transform: translateY(200px); }
+    20% { opacity: 1; transform: translateY(100px); }
+    40% { transform: translateY(-50px); }
+    60% { transform: translateY(-100px); }
+    80% { transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* PASSO 7: Caminhão Cavalinho */
+  .caminhao {
+    position: absolute; top: 35%; width: 320px; height: 220px;
+    opacity: 0;
+    animation: transformacao 3.5s ease-in-out 7s forwards;
+  }
+  @keyframes transformacao {
+    0% { opacity: 0; transform: scale(0.5) rotate(180deg); }
+    50% { opacity: 0.5; transform: scale(1.2) rotate(90deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+  }
+
+  /* PASSO 8-9: Painel */
+  .painel {
+    position: absolute; bottom: 10%; width: 90%; height: 160px;
+    background: linear-gradient(180deg, #1a1a2e 0%, #0a0a0f 100%);
+    border: 3px solid var(--ouro-soberano);
+    border-radius: 12px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    opacity: 0;
+    animation: painelAcende 2.5s ease-out 9s forwards;
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.4);
+  }
+  .painel h1 {
+    font-size: 3rem; color: var(--ouro-soberano);
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.8), 2px 2px 4px rgba(0,0,0,0.8);
+    margin-bottom: 10px;
+    letter-spacing: 4px;
+  }
+  .painel p {
+    color: var(--branco-radiante); font-size: 1.3rem; letter-spacing: 5px;
+    text-transform: uppercase;
+  }
+  @keyframes painelAcende {
+    0% { opacity: 0; transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Fade Out Final */
+  .splash-container { animation: fadeOut 1s ease-in-out 11.5s forwards; }
+  @keyframes fadeOut { to { opacity: 0; visibility: hidden; } }
+</style>
+</head>
+<body>
+
+<div class="splash-container">
+  <div class="cena">
+    <div class="brilho"></div>
+
+    <!-- GIGANTE DAILEON -->
+    <div class="gigante">
+      <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ouro-relevo" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFF8DC"/>
+            <stop offset="30%" stop-color="#D4AF37"/>
+            <stop offset="70%" stop-color="#AA7C11"/>
+            <stop offset="100%" stop-color="#8B6914"/>
+          </linearGradient>
+          <filter id="relevo-3d" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="1" dy="2" stdDeviation="1" flood-color="#000" flood-opacity="0.8"/>
+            <feDropShadow dx="-1" dy="-1" stdDeviation="0.5" flood-color="#FFF" flood-opacity="0.6"/>
+          </filter>
+        </defs>
+        <!-- Corpo do Gigante -->
+        <path d="M30,20 L70,20 L75,60 L80,100 L70,150 L30,150 L20,100 L25,60 Z" 
+              fill="#0A1F44" stroke="#D4AF37" stroke-width="1.5"/>
+        <!-- Cabeça -->
+        <circle cx="50" cy="15" r="10" fill="#0A1F44" stroke="#D4AF37" stroke-width="1.5"/>
+        <!-- Cruz no peito -->
+        <path d="M45,40 L55,40 L55,60 L45,60 Z" fill="#D4AF37"/>
+        <path d="M40,45 L60,45 L60,55 L40,55 Z" fill="#D4AF37"/>
+        <!-- RELEVO DOURADO NO PEITO -->
+        <text x="50" y="85" text-anchor="middle" 
+              font-family="Arial Black, sans-serif" font-weight="900" font-size="11" 
+              fill="url(#ouro-relevo)" filter="url(#relevo-3d)" letter-spacing="0.5">
+          SOUSA 2.0
+        </text>
+        <!-- Olhos brilhantes -->
+        <circle cx="46" cy="14" r="1.5" fill="#FFFFFF"/>
+        <circle cx="54" cy="14" r="1.5" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <!-- AVATAR DO FUNDADOR -->
+    <div class="avatar">
+      <svg viewBox="0 0 50 80" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="25" cy="15" r="12" fill="#E8C9A0"/>
+        <path d="M10,30 L40,30 L45,70 L5,70 Z" fill="#0A1F44"/>
+        <!-- Cabelos grisalhos -->
+        <path d="M13,10 Q25,5 37,10 Q35,3 25,3 Q15,3 13,10 Z" fill="#C0C0C0"/>
+      </svg>
+    </div>
+
+    <!-- CAMINHÃO CAVALINHO -->
+    <div class="caminhao">
+      <svg viewBox="0 0 150 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ouro-relevo2" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFF8DC"/>
+            <stop offset="30%" stop-color="#D4AF37"/>
+            <stop offset="70%" stop-color="#AA7C11"/>
+            <stop offset="100%" stop-color="#8B6914"/>
+          </linearGradient>
+          <filter id="relevo-3d2" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="1" dy="2" stdDeviation="1" flood-color="#000" flood-opacity="0.8"/>
+            <feDropShadow dx="-1" dy="-1" stdDeviation="0.5" flood-color="#FFF" flood-opacity="0.6"/>
+          </filter>
+        </defs>
+        <!-- Cabine -->
+        <rect x="10" y="20" width="60" height="50" fill="#CAFF42" rx="5" stroke="#0A1F44" stroke-width="1"/>
+        <!-- Carroceria -->
+        <rect x="70" y="30" width="70" height="40" fill="#0A1F44" rx="3" stroke="#D4AF37" stroke-width="1"/>
+        <!-- Rodas -->
+        <circle cx="30" cy="75" r="10" fill="#050508"/>
+        <circle cx="110" cy="75" r="10" fill="#050508"/>
+        <circle cx="30" cy="75" r="4" fill="#D4AF37"/>
+        <circle cx="110" cy="75" r="4" fill="#D4AF37"/>
+        <!-- Escapamentos verticais (canto externo traseiro) -->
+        <rect x="130" y="10" width="5" height="20" fill="#D4AF37" rx="1"/>
+        <rect x="138" y="10" width="5" height="20" fill="#D4AF37" rx="1"/>
+        <!-- Para-brisa -->
+        <rect x="15" y="25" width="50" height="20" fill="#FFFFFF" opacity="0.6" rx="2"/>
+        <!-- RELEVO DOURADO NA LATERAL DA CABINE -->
+        <text x="40" y="55" text-anchor="middle" 
+              font-family="Arial Black, sans-serif" font-weight="900" font-size="9" 
+              fill="url(#ouro-relevo2)" filter="url(#relevo-3d2)" letter-spacing="0.3">
+          SOUSA 2.0
+        </text>
+      </svg>
+    </div>
+
+    <!-- PAINEL DE COMANDO -->
+    <div class="painel">
+      <h1>SOUSA 2.0</h1>
+      <p>COMANDO → SOUSA IA</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Áudio Procedural (Web Audio API) — Leveza Total
+  const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  function playTone(freq, duration, type = 'sine', delay = 0) {
+    setTimeout(() => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    }, delay * 1000);
+  }
+  playTone(440, 0.5, 'sine', 1);
+  playTone(220, 1.5, 'sawtooth', 3);
+  playTone(330, 0.8, 'triangle', 7);
+  playTone(550, 1.2, 'square', 9);
+
+  setTimeout(() => {
+    console.log(' SOUSA 2.0: Sistema pronto. ENGINE FURU PAWÄ!');
+  }, 12000);
+</script>
+
+</body>
+</html>

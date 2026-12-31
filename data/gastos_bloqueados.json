@@ -1,0 +1,16 @@
+[
+    {
+        "timestamp": "2026-10-07T09:38:01.734445",
+        "servico": "openai_api",
+        "valor_estimado": 50.0,
+        "justificativa": "GPT-4 para tarefa complexa",
+        "status": "BLOQUEADO_GUARDIAO"
+    },
+    {
+        "timestamp": "2026-10-07T09:38:01.745961",
+        "servico": "adobe_premium",
+        "valor_estimado": 99.9,
+        "justificativa": "Edição de vídeo",
+        "status": "BLOQUEADO_GUARDIAO"
+    }
+]

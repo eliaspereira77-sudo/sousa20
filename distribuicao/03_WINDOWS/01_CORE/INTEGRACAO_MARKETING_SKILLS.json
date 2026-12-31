@@ -1,0 +1,111 @@
+﻿{
+    "REGRAS_SINCRONIZACAO":  [
+                                 "🧠 SOUSA IA é a ponte — distribui, coordena, consolida",
+                                 "👑 Toda estratégia é apresentada a VOCÊ antes de executar",
+                                 "🎤 Nenhuma ferramenta substitui sua voz — amplifica sua mensagem",
+                                 "📊 Os resultados voltam aqui — você vê, decide, orienta",
+                                 "🔄 Atualização automática: se o repositório cresce, o sistema cresce junto",
+                                 "🕊️ Nada é feito sem aprovação. Nada é publicado sem sua palavra."
+                             ],
+    "METADADOS":  {
+                      "DATA":  "11/10/2026",
+                      "VERSAO":  "v1.0",
+                      "FUNDADOR":  "Dionisio Lima",
+                      "FONTE":  "https://github.com/coreyhaines31/marketingskills",
+                      "NOME":  "INTEGRAÇÃO MARKETING SKILLS → SOUSA 2.0",
+                      "STATUS":  "✅ ATIVA E SINCRONIZADA"
+                  },
+    "MAPEAMENTO_AGENTES":  {
+                               "ESTRATEGISTA":  {
+                                                    "AGENTE":  "🧭 ESTRATEGISTA",
+                                                    "PRINCIPIO":  "Visão de anos, não de dias. Mostrar sucessos E fracassos.",
+                                                    "SKILLS":  [
+                                                                   "marketing-plan",
+                                                                   "analytics",
+                                                                   "seo-audit",
+                                                                   "marketing-council",
+                                                                   "marketing-loops",
+                                                                   "marketing-ideas",
+                                                                   "customer-research"
+                                                               ],
+                                                    "FUNCAO":  "Planejar, analisar e apontar o caminho certo"
+                                                },
+                               "PRODUTOR":  {
+                                                "AGENTE":  "🎬 PRODUTOR",
+                                                "PRINCIPIO":  "A ferramenta dá a forma. Você dá a voz.",
+                                                "SKILLS":  [
+                                                               "copywriting",
+                                                               "copy-editing",
+                                                               "content-strategy",
+                                                               "social",
+                                                               "video",
+                                                               "image",
+                                                               "marketing-ideas"
+                                                           ],
+                                                "FUNCAO":  "Criar conteúdo autêntico com estratégia"
+                                            },
+                               "ADS":  {
+                                           "AGENTE":  "💻 ADS",
+                                           "PRINCIPIO":  "Automatizar o repetitivo para sobrar tempo para o essencial.",
+                                           "SKILLS":  [
+                                                          "ai-seo",
+                                                          "programmatic-seo",
+                                                          "schema",
+                                                          "site-architecture",
+                                                          "emails",
+                                                          "sms",
+                                                          "directory-submissions",
+                                                          "free-tools"
+                                                      ],
+                                           "FUNCAO":  "Automatizar, estruturar, construir sistemas eficientes"
+                                       },
+                               "SOUSA_DROP":  {
+                                                  "AGENTE":  "📦 SOUSA DROP",
+                                                  "PRINCIPIO":  "Reputação viaja com cada produto. Confiança é o bem maior.",
+                                                  "SKILLS":  [
+                                                                 "product-marketing",
+                                                                 "competitor-profiling",
+                                                                 "competitors",
+                                                                 "co-marketing",
+                                                                 "public-relations",
+                                                                 "launch"
+                                                             ],
+                                                  "FUNCAO":  "Construir parcerias sólidas e produtos confiáveis"
+                                              },
+                               "AFILIADOS_PRO":  {
+                                                     "AGENTE":  "🤝 AFILIADOS PRÓ",
+                                                     "PRINCIPIO":  "Cada indicação carrega nosso nome. Nada de enganação.",
+                                                     "SKILLS":  [
+                                                                    "offers",
+                                                                    "lead-magnets",
+                                                                    "pricing",
+                                                                    "marketing-psychology",
+                                                                    "ab-testing",
+                                                                    "referrals",
+                                                                    "prospecting"
+                                                                ],
+                                                     "FUNCAO":  "Recomendar com honestidade e converter com ética"
+                                                 },
+                               "QUANTUM":  {
+                                               "AGENTE":  "⚛️ QUANTUM",
+                                               "PRINCIPIO":  "Respeitar o risco é permanecer no mercado. Dados \u003e achismo.",
+                                               "SKILLS":  [
+                                                              "ab-testing",
+                                                              "cro",
+                                                              "attribution",
+                                                              "churn-prevention",
+                                                              "revops",
+                                                              "emails",
+                                                              "sms"
+                                                          ],
+                                               "FUNCAO":  "Medir, testar, otimizar com disciplina"
+                                           },
+                               "SABER":  {
+                                             "AGENTE":  "📚 SABER",
+                                             "PRINCIPIO":  "A memória coletiva é o maior patrimônio da Holding.",
+                                             "SKILLS":  "TODAS as pastas da raiz /skills",
+                                             "FUNCAO":  "Preservar todo o conhecimento para nunca recomeçar do zero"
+                                         }
+                           },
+    "DECLARACAO_FINAL":  "O conhecimento de fora entra.\nA estratégia de fora é estudada.\nMas a direção é SUA. A voz é SUA. O resultado é SEU.\n\nMarketingskills é a biblioteca.\nSOUSA IA é a organizadora.\nVocê é o dono de tudo.\n\nIntegrado. Sincronizado. Funcionando."
+}

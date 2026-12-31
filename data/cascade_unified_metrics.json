@@ -1,0 +1,15 @@
+[
+    {
+        "tarefa": {
+            "tipo": "gerar_anuncio_mercado_livre",
+            "produto": {
+                "valor": 300,
+                "publico": "geral"
+            }
+        },
+        "cascata_usada": "CASCATA_DE_APIS",
+        "nivel_selecionado": "Ollama Local (Modelo Pequeno)",
+        "timestamp": "2026-10-07T08:42:52.556564",
+        "status": "SELECIONADO"
+    }
+]

@@ -1,0 +1,17 @@
+{
+    "gestao_de_risco": [
+        "Nunca arriscar mais de 1% a 2% do capital total por operação.",
+        "Stop-loss é OBRIGATÓRIO e inegociável em toda entrada.",
+        "Relação Risco:Retorno (R:R) mínima de 1:2 para qualquer operação."
+    ],
+    "compliance_fiscal_brasil": [
+        "Declaração obrigatória à Receita Federal se vendas mensais > R$ 35.000 (cripto) ou qualquer valor (day trade).",
+        "Manter registro histórico de todas as notas de corretagem (DARF gerado se houver lucro tributável).",
+        "Evitar exchanges não regulamentadas ou tokens sem auditoria de contrato inteligente (honeypots)."
+    ],
+    "ferramentas_custo_zero": [
+        "Usar APIs gratuitas (CoinGecko, Binance) em vez de indicadores pagos.",
+        "Usar Python (pandas, ccxt, backtrader) para backtesting em vez de comprar 'sinais'.",
+        "Paper Trading (conta demo) é obrigatório por 30 dias antes de qualquer capital real."
+    ]
+}

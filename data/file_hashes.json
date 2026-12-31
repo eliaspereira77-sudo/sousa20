@@ -1,0 +1,30 @@
+{
+    "SOUSA_MEMORIA_DNA.json": {
+        "hash": "7b6fd753421263f3db6a9a632a38fe494fc1b5da1270c09ab2936838400c580d",
+        "timestamp": "2026-10-07T06:28:05.825867"
+    },
+    "SOUSA_COFRE_CHAVES.json": {
+        "hash": "09e8c8094e012249e10ab86fba11389a3fefac9557c0a00790653466390ea4db",
+        "timestamp": "2026-10-07T06:28:04.001649"
+    },
+    "SOUSA_MASTER_INDEX.md": {
+        "hash": "fb90e2322a1155beba889f376150026c303fdd2ace7df49f320128a2689c541b",
+        "timestamp": "2026-10-07T06:28:04.017605"
+    },
+    "core/cardan_bridge.py": {
+        "hash": "0680902adabc293f6accfa6105b6d45d8d72bac370a5ffe44572542c6fdd6e90",
+        "timestamp": "2026-10-07T06:28:04.032655"
+    },
+    "utils/security.py": {
+        "hash": "aeb171d1e9bc8f40926ca5c951fa360ee203de47febdbea98a3c5d7fe414278d",
+        "timestamp": "2026-10-07T06:28:04.044790"
+    },
+    "utils/safe_io.py": {
+        "hash": "1aae774326ec36114badd75601e6cd0fa39de4168a995399c400c3ad8d822b99",
+        "timestamp": "2026-10-07T06:28:04.079221"
+    },
+    "agents/health_agent.py": {
+        "hash": "f675e1a5695a04710633828a9d1e1d98e8494bdf223dc384b8506f6f3e0cda30",
+        "timestamp": "2026-10-07T06:28:04.093098"
+    }
+}

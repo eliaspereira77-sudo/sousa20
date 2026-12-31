@@ -1,0 +1,4 @@
+﻿# Pautas da semana - Tecnologia Viva
+Como configurar IA local gratuita no Windows 11 com 8GB de VRAM
+5 automações simples em Python para economizar tempo no dia a dia
+Vale a pena usar Termux no celular para rodar scripts de automação?

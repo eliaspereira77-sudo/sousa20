@@ -1,0 +1,11 @@
+{
+    "ciclo_atual": 1,
+    "historico_otimizacao": [
+        {
+            "ciclo": 1,
+            "status_afiliados": "Otimizado com base na conversão anterior",
+            "ajuste_algoritmo": "Parâmetros de pauta refinados automaticamente",
+            "feedback": "Nenhum ruído detectado. Sistema operando em ciclo fechado de melhoria contínua."
+        }
+    ]
+}

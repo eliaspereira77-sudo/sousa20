@@ -1,0 +1,42 @@
+# SOUSA 2.0 - FILTRO DE ENVIO CLASP (consolidado, sem duplicidade)
+
+# Monitor local
+MonitorSintaxe*.js
+
+# Logs locais
+07_LOG/**
+
+# Backups e histórico
+*_BACKUP_*
+BACKUP_*/**
+BACKUP_*
+_ARQUIVO_HISTORICO/**
+*.OLD.js
+
+# Núcleos substituídos (versões antigas)
+NucleoOrquestrador_V2.js
+NucleoOrquestrador.js
+
+# Módulos da esteira do túnel - pendentes de reescrita para sintaxe Apps Script
+SOUSA_AUTHORIZATION_GATE.js
+SOUSA_COMMAND_LISTENER.js
+SOUSA_COMMAND_ROUTER.js
+SOUSA_MOBILE_GATEWAY.js
+SOUSAILEON_ARM_V1.js
+SOUSAILEON_ARM_V2.js
+SOUSAILEON_BLOCK_MANAGER_V1.js
+SOUSAILEON_COMMAND.js
+
+# Campanhas - variantes paralelas removidas na unificação
+CAMPAIGN_PERSISTENCE.js
+CAMPAIGN_RUNTIME.js
+CAMPAIGN_STATE_MACHINE.js
+
+# Catálogos - variantes paralelas removidas na unificação
+SOUSA_APIS_CASCATA.gs.js
+SOUSA_MARKETPLACE_CASCATA.gs.js
+
+# Testes locais - ficam na oficina (Sousa Lab), não vão para a carreta em produção
+TESTE_*.js
+
+node_modules/**

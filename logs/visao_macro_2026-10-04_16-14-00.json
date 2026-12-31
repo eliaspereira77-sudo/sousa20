@@ -1,0 +1,11 @@
+﻿{
+    "output_completo":  "\n================================================================================\nTraceback (most recent call last):\n  File \"C:\\Users\\Dionisio Lima\\OneDrive\\┴rea de Trabalho\\SOUSA_2.0_PRODUCAO\\sousa_web_sensors.py\", line 90, in \u003cmodule\u003e\n    sensor.gerar_relatorio_macro_3d(\"automacao video open source\")\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Dionisio Lima\\OneDrive\\┴rea de Trabalho\\SOUSA_2.0_PRODUCAO\\sousa_web_sensors.py\", line 60, in gerar_relatorio_macro_3d\n    print(f\"  \\U0001f981 SOUSA 2.0: RELATËRIO DE VIS├O MACRO EXTERNA 3D 360░\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: \u0027charmap\u0027 codec can\u0027t encode character \u0027\\U0001f981\u0027 in position 2: character maps to \u003cundefined\u003e",
+    "timestamp":  "2026-10-04T16:14:00",
+    "foco":  "automacao IA open source 2026",
+    "tipo_sondagem":  "VISAO_MACRO_EXTERNA_3D_360",
+    "sensores_utilizados":  [
+                                "GitHub API",
+                                "DuckDuckGo HTML"
+                            ],
+    "status":  "CONSOLIDADO"
+}

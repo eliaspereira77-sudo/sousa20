@@ -1,0 +1,52 @@
+[
+    {
+        "estrategia": "Altcoin 100x",
+        "descricao_original": "Comprar agora porque está bombando no Twitter e vai subir muito.",
+        "data_avaliacao": "2026-10-07T09:54:00.427025",
+        "criterios_empiricus": {
+            "dados_empiricos": {
+                "status": "REPROVADO",
+                "observacao": "Baseada apenas em narrativa ou opinião, sem lastro de dados."
+            },
+            "analise_macro": {
+                "status": "APROVADO",
+                "observacao": "Alinhada com o cenário macroeconômico atual de busca por ativos reais e proteção."
+            },
+            "assimetria": {
+                "status": "REPROVADO",
+                "observacao": "Assimetria desfavorável. O risco não compensa o retorno potencial."
+            },
+            "viés_contrarian": {
+                "status": "APROVADO",
+                "observacao": "Estratégia foge do consenso eufórico do mercado, apresentando valor real."
+            }
+        },
+        "veredito_final": "REPROVADO_PARA_REVISAO",
+        "recomendacao": "Estratégia falhou em: dados_empiricos, assimetria. Refinar antes de qualquer execução."
+    },
+    {
+        "estrategia": "Arbitragem Estatística",
+        "descricao_original": "Estratégia com backtest de 2 anos mostrando 65% de acerto, com dados históricos de mean reversion.",
+        "data_avaliacao": "2026-10-07T09:54:00.431668",
+        "criterios_empiricus": {
+            "dados_empiricos": {
+                "status": "APROVADO",
+                "observacao": "Baseada em dados empíricos verificáveis."
+            },
+            "analise_macro": {
+                "status": "APROVADO",
+                "observacao": "Alinhada com o cenário macroeconômico atual de busca por ativos reais e proteção."
+            },
+            "assimetria": {
+                "status": "APROVADO",
+                "observacao": "Assimetria favorável (Retorno 15x vs Risco 5x)."
+            },
+            "viés_contrarian": {
+                "status": "APROVADO",
+                "observacao": "Estratégia foge do consenso eufórico do mercado, apresentando valor real."
+            }
+        },
+        "veredito_final": "APROVADO_COM_RESERVAS",
+        "recomendacao": "Estratégia sólida. Prosseguir com alocação controlada e monitoramento contínuo."
+    }
+]

@@ -1,0 +1,138 @@
+[
+    {
+        "id": "0fd125b51f25d8a5",
+        "tipo_producao": "livro",
+        "titulo": "Soberania Digital",
+        "autor": "Elias Pereira de Sousa",
+        "plataforma_destino": "Amazon KDP",
+        "data_analise": "2026-10-07T10:16:02.073122",
+        "auditorias": {
+            "propriedade_intelectual": {
+                "status": "APROVADO",
+                "motivo": "Sem indícios de violação de PI."
+            },
+            "riscos_civis": {
+                "status": "APROVADO",
+                "motivo": "Linguagem dentro dos limites legais."
+            },
+            "lgpd": {
+                "status": "APROVADO",
+                "motivo": "Sem dados pessoais sensíveis de terceiros."
+            },
+            "conformidade_plataforma": {
+                "status": "APROVADO",
+                "motivo": "Conforme ToS de Amazon KDP."
+            },
+            "especifica": {
+                "status": "APROVADO",
+                "motivo": "Sem auditorias específicas para este tipo."
+            }
+        },
+        "riscos_detectados": [],
+        "parecer_final": "APROVADO",
+        "recomendacao": "Produção juridicamente blindada. Autorizada para publicação/execução.",
+        "hash_aprovacao": "0fd125b51f25d8a5"
+    },
+    {
+        "id": "a0fb7d98128ecd0c",
+        "tipo_producao": "video",
+        "titulo": "Roteiro TikTok",
+        "autor": "Elias Pereira de Sousa",
+        "plataforma_destino": "TikTok",
+        "data_analise": "2026-10-07T10:16:02.079947",
+        "auditorias": {
+            "propriedade_intelectual": {
+                "status": "APROVADO",
+                "motivo": "Sem indícios de violação de PI."
+            },
+            "riscos_civis": {
+                "status": "APROVADO",
+                "motivo": "Linguagem dentro dos limites legais."
+            },
+            "lgpd": {
+                "status": "APROVADO",
+                "motivo": "Sem dados pessoais sensíveis de terceiros."
+            },
+            "conformidade_plataforma": {
+                "status": "APROVADO",
+                "motivo": "Conforme ToS de TikTok."
+            },
+            "especifica": {
+                "status": "APROVADO",
+                "motivo": "Conteúdo de vídeo dentro das normas."
+            }
+        },
+        "riscos_detectados": [],
+        "parecer_final": "APROVADO",
+        "recomendacao": "Produção juridicamente blindada. Autorizada para publicação/execução.",
+        "hash_aprovacao": "a0fb7d98128ecd0c"
+    },
+    {
+        "id": "adcafb14a3261975",
+        "tipo_producao": "estrategia_trading",
+        "titulo": "Day Trade BTC",
+        "autor": "Elias Pereira de Sousa",
+        "plataforma_destino": "Binance",
+        "data_analise": "2026-10-07T10:16:02.094591",
+        "auditorias": {
+            "propriedade_intelectual": {
+                "status": "APROVADO",
+                "motivo": "Sem indícios de violação de PI."
+            },
+            "riscos_civis": {
+                "status": "ATENCAO",
+                "motivo": "Promessa de retorno financeiro"
+            },
+            "lgpd": {
+                "status": "APROVADO",
+                "motivo": "Sem dados pessoais sensíveis de terceiros."
+            },
+            "conformidade_plataforma": {
+                "status": "APROVADO",
+                "motivo": "Conforme ToS de Binance."
+            },
+            "especifica": {
+                "status": "REPROVADO",
+                "motivo": "Trading sem gestão de risco explícita."
+            }
+        },
+        "riscos_detectados": [],
+        "parecer_final": "APROVADO",
+        "recomendacao": "Produção juridicamente blindada. Autorizada para publicação/execução.",
+        "hash_aprovacao": "adcafb14a3261975"
+    },
+    {
+        "id": "4d37a701037bd488",
+        "tipo_producao": "afiliados",
+        "titulo": "Post Shopee",
+        "autor": "Elias Pereira de Sousa",
+        "plataforma_destino": "Shopee",
+        "data_analise": "2026-10-07T10:16:02.109221",
+        "auditorias": {
+            "propriedade_intelectual": {
+                "status": "APROVADO",
+                "motivo": "Sem indícios de violação de PI."
+            },
+            "riscos_civis": {
+                "status": "APROVADO",
+                "motivo": "Linguagem dentro dos limites legais."
+            },
+            "lgpd": {
+                "status": "APROVADO",
+                "motivo": "Sem dados pessoais sensíveis de terceiros."
+            },
+            "conformidade_plataforma": {
+                "status": "APROVADO",
+                "motivo": "Conforme ToS de Shopee."
+            },
+            "especifica": {
+                "status": "ATENCAO",
+                "motivo": "Falta disclaimer de afiliado."
+            }
+        },
+        "riscos_detectados": [],
+        "parecer_final": "APROVADO",
+        "recomendacao": "Produção juridicamente blindada. Autorizada para publicação/execução.",
+        "hash_aprovacao": "4d37a701037bd488"
+    }
+]

@@ -1,0 +1,16 @@
+﻿{
+    "name":  "SOUSA 2.0 - Holding Familiar Sousa",
+    "short_name":  "SOUSA 2.0",
+    "start_url":  "/frontend/splash.html",
+    "display":  "standalone",
+    "background_color":  "#0A1F44",
+    "theme_color":  "#D4AF37",
+    "description":  "O Sistema Soberano do Fundador Elias Pereira de Sousa.",
+    "icons":  [
+                  {
+                      "src":  "/assets/fundador/icon_oficial.png",
+                      "sizes":  "192x192",
+                      "type":  "image/png"
+                  }
+              ]
+}

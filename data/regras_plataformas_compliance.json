@@ -1,0 +1,22 @@
+{
+    "shopee": [
+        "Proibido spam de links em comentários",
+        "Obrigatório divulgar que é link de afiliado",
+        "Proibido conteúdo enganoso sobre preço"
+    ],
+    "tiktok": [
+        "Proibido redirecionamento agressivo para fora do app nos primeiros segundos",
+        "Conteúdo deve ter valor agregado (entretenimento/educação)",
+        "Proibido uso de marcas registradas sem autorização"
+    ],
+    "amazon_associates": [
+        "Proibido enviar links de afiliado por email offline ou SMS",
+        "Obrigatório disclaimer de afiliado visível",
+        "Proibido comprar através do próprio link"
+    ],
+    "mercado_livre": [
+        "Proibido finalizar venda fora da plataforma",
+        "Proibido informações de contato no anúncio",
+        "Prazos de entrega devem ser reais"
+    ]
+}

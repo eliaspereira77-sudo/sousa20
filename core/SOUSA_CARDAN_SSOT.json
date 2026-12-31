@@ -1,0 +1,26 @@
+{
+  "versao": "3.2-AI-BRAIN-SSOT",
+  "fundador": "Elias Pereira de Sousa",
+  "governanca": "SOUSA_GUARDIAN (0,01%)",
+  "conexao_nativa": "AI_BRAIN + Triade_Documental + Jarvis_Registry",
+  "autenticacao": "Google_Credential_Perene",
+  "energia": "ZERO_BACKGROUND_SOB_DEMANDA",
+  "regra_custo": "0800",
+  "identidade_visual": {
+    "fundo": "#FFFFFF",
+    "primaria": "#0A1642",
+    "destaque": "#FFD700"
+  },
+  "apps": {
+    "deepseek":   { "pkg": "com.deepseek.chat",         "role": "codigo_pesado",       "tier": "pesado" },
+    "qwen":       { "pkg": "ai.qwenlm.chat.android",    "role": "codigo_multilingue",  "tier": "pesado" },
+    "claude":     { "pkg": "com.anthropic.claude",      "role": "escrita_arquitetura", "tier": "pesado" },
+    "chatgpt":    { "pkg": "com.openai.chatgpt",        "role": "raciocinio_geral",    "tier": "pesado" },
+    "perplexity": { "pkg": "ai.perplexity.app.android", "role": "pesquisa_fontes",     "tier": "pesquisa" },
+    "manus":      { "pkg": "im.manus.app",              "role": "agente_autonomo",     "tier": "agente" },
+    "copilot":    { "pkg": "com.microsoft.copilot",     "role": "produtividade",       "tier": "medio" },
+    "meta":       { "pkg": "com.facebook.orca",         "role": "social_rapido",       "tier": "leve" },
+    "dola":       { "pkg": "com.larus.nova",            "role": "rotina_rapida",       "tier": "leve" },
+    "luzia":      { "pkg": "com.luzia.app",             "role": "assistente_voz",      "tier": "leve" }
+  }
+}

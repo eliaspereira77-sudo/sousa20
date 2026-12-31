@@ -1,0 +1,15 @@
+{
+  "ecossistema": "SOUSA 2.0",
+  "fundador": "Elias Pereira de Sousa",
+  "modulos": {
+    "android_lite_profile": {
+      "caminho": "config/android_lite_profile.json",
+      "sha256": "19e6e39376fc74b6eedd6d23015f20701c5e05c74d9062003eac65860d6385a6",
+      "linhas": 26,
+      "conformidade_ssot": true,
+      "status": "HOMOLOGADO_DESKTOP",
+      "atualizado_em": "2026-11-29T09:37:02.142289+00:00"
+    }
+  },
+  "ultima_sincronia_desktop": "2026-11-29T09:37:02.142370+00:00"
+}

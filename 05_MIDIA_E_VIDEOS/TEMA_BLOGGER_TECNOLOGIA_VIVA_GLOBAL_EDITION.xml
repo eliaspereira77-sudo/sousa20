@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:responsive='true' b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <title><data:blog.pageTitle/></title>
+  
+  <b:include data='blog' name='all-head-content'/>
+
+  <!-- Fontes Globais de Alta Performance & Ícones FontAwesome -->
+  <link href='https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap' rel='stylesheet'/>
+  <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
+
+  <!-- CSS Modular Hospedado no GitHub: Edição Automática sem tocar no Blogger -->
+  <link href='https://cdn.jsdelivr.net/gh/eliaspereira77-sudo/sousa20@main/theme/tecnologia_viva_global.css' rel='stylesheet'/>
+
+  <b:skin><![CDATA[
+  /* Fallback Inline */
+  body { background-color: #0a0c10; color: #f0f4f8; font-family: 'Inter', sans-serif; }
+  ]]></b:skin>
+</head>
+
+<body>
+  <!-- CABEÇALHO GLOBAL -->
+  <header class='global-header'>
+    <div class='header-inner'>
+      <div class='brand-box'>
+        <h1>TECNOLOGIA VIVA</h1>
+        <div class='tagline'>LIVING TECH • SOUSA 2.0 GLOBAL PORTAL</div>
+      </div>
+
+      <div class='global-actions'>
+        <!-- SELETOR DE IDIOMAS GOOGLE TRANSLATE (80+ PAÍSES) -->
+        <div id='google_translate_element'/>
+
+        <!-- SATÉLITES SOCIAIS OFICIAIS -->
+        <div class='social-capsule'>
+          <a class='social-btn' href='https://www.instagram.com/eliasdesousa1977/' target='_blank' title='Instagram Autoridade'><i class='fab fa-instagram'/></a>
+          <a class='social-btn' href='https://www.instagram.com/pereiradesousaelias/' target='_blank' title='Instagram Projetos'><i class='fas fa-code'/></a>
+          <a class='social-btn' href='https://www.youtube.com/@EliasPereiradeSousa1977' target='_blank' title='YouTube Oficial'><i class='fab fa-youtube'/></a>
+          <a class='social-btn' href='https://k.kwai.com/u/@ELIASNOSTALGIA/CVvZTGEb' target='_blank' title='Kwai Nostalgia'><i class='fas fa-tv'/></a>
+          <a class='social-btn' href='https://www.tiktok.com/@elias.sousa108' target='_blank' title='TikTok Oficial'><i class='fab fa-tiktok'/></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA "TÚNEL DO TEMPO" & CLUSTERS DE CONTEÚDO RETRÔ-FUTURISTA -->
+  <nav class='time-tunnel-nav'>
+    <div class='time-tunnel-inner'>
+      <a class='tunnel-pill active' href='/'><i class='fas fa-globe'/> Global Feed</a>
+      <a class='tunnel-pill' href='/search/label/IA%20Gratuita%200800'><i class='fas fa-robot'/> Free AI 0800</a>
+      <a class='tunnel-pill' href='/search/label/Desenvolvimento%20%26%20ADS'><i class='fas fa-laptop-code'/> Software &amp; ADS</a>
+      <a class='tunnel-pill' href='/search/label/Automa%C3%A7%C3%A3o%20%26%20No-Code'><i class='fas fa-bolt'/> No-Code Sync</a>
+      <a class='tunnel-pill' href='/search/label/Futuro%20da%20Tecnologia'><i class='fas fa-satellite'/> Future Tech</a>
+      <a class='tunnel-pill' href='https://k.kwai.com/u/@ELIASNOSTALGIA/CVvZTGEb' target='_blank'><i class='fas fa-history'/> Acervo Nostalgia</a>
+    </div>
+  </nav>
+
+  <!-- ESTRUTURA CENTRAL -->
+  <div class='layout-wrapper'>
+    <!-- FEED DE ARTIGOS -->
+    <main class='main-feed'>
+      <b:section class='main' id='main' showaddelement='yes'>
+        <b:widget id='Blog1' locked='true' title='Postagens no blog' type='Blog'>
+          <b:includable id='main' var='top'>
+            <b:loop values='data:posts' var='post'>
+              <article class='post-card'>
+                <span class='post-badge'>Living Tech • Global Insight</span>
+                <h2 class='post-title'>
+                  <a expr:href='data:post.url'><data:post.title/></a>
+                </h2>
+                <div class='post-meta'>
+                  <span><i class='far fa-calendar-alt'/> <data:post.dateHeader/></span>
+                  <span><i class='far fa-user'/> Elias Pereira de Sousa</span>
+                </div>
+                <div class='post-body'>
+                  <data:post.body/>
+                </div>
+              </article>
+            </b:loop>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </main>
+
+    <!-- SIDEBAR COM PERFIL SOBERANO & WIDGETS -->
+    <aside class='sidebar'>
+      <!-- WIDGET AUTOR CANÔNICO -->
+      <div class='widget-box author-card'>
+        <div class='widget-title'><i class='fas fa-user-astronaut'/> Chief Architect</div>
+        <img alt='Elias Pereira de Sousa' class='author-avatar' src='https://avatars.githubusercontent.com/u/108502591?v=4'/>
+        <div class='author-name'>Elias Pereira de Sousa</div>
+        <div class='author-title'>Developer @ EMEF Dionisio Lima | ADS UNOPAR</div>
+        <p class='author-bio'>
+          De Itinga do Pará para o mundo. Integrando vivências acadêmicas da UNOPAR e atuação profissional na EMEF Dionisio Lima sob incentivo da Gestora Olga Dias Lima. Membro do Google Developer Program com domínio em Android, Python e arquiteturas de IA soberana a custo zero (Regra 0800).
+        </p>
+        <div class='social-capsule' style='justify-content: center;'>
+          <a class='social-btn' href='https://www.instagram.com/eliasdesousa1977/' target='_blank' title='Instagram Autoridade'><i class='fab fa-instagram'/></a>
+          <a class='social-btn' href='https://www.instagram.com/pereiradesousaelias/' target='_blank' title='Instagram Projetos'><i class='fas fa-code'/></a>
+          <a class='social-btn' href='https://github.com/eliaspereira77-sudo' target='_blank' title='GitHub Oficial'><i class='fab fa-github'/></a>
+        </div>
+      </div>
+
+      <!-- WIDGET CARTA DE NAVEGAÇÃO INTERNACIONAL -->
+      <div class='widget-box'>
+        <div class='widget-title'><i class='fas fa-satellite-dish'/> Global Transmission</div>
+        <p style='font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px;'>
+          Transmissão contínua em 2 edições diárias para mais de 80 países (Americas, Europe, Asia, Africa, Middle East &amp; Oceania).
+        </p>
+        <div style='background: #111520; padding: 10px; border-radius: 6px; border: 1px solid var(--card-border); font-size: 0.8rem;'>
+          <div><i class='fas fa-check-circle' style='color: var(--neon-blue);'/> <strong>PT-BR:</strong> 08:00 BRT Diário</div>
+          <div style='margin-top: 5px;'><i class='fas fa-check-circle' style='color: var(--gold);'/> <strong>Global EN:</strong> Worldwide Syndication</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- REPRODUTOR MULTIMÍDIA FLUTUANTE RETRÔ (TECNOLOGIA VIVA SOUNDSCAPE) -->
+  <footer class='retro-player-bar'>
+    <div class='player-inner'>
+      <div class='player-track-info'>
+        <i class='fas fa-compact-disc player-vinyl-icon'/>
+        <div class='track-details'>
+          <div class='track-name'>Tecnologia Viva Soundscape • Stream Contínuo</div>
+          <div class='track-station'>Acervo Retrô &amp; Vintage Synthwave 0800</div>
+        </div>
+      </div>
+
+      <div class='player-controls'>
+        <audio controls='controls' preload='none'>
+          <source src='https://stream.zeno.fm/0r0xa792kwzuv' type='audio/mpeg'/>
+          Seu navegador não suporta reprodução de áudio.
+        </audio>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Modular Hospedado no GitHub: Controle de Player & Interações -->
+  <script src='https://cdn.jsdelivr.net/gh/eliaspereira77-sudo/sousa20@main/theme/tecnologia_viva_global.js'/>
+
+  <!-- SCRIPT GOOGLE TRANSLATE MULTILÍNGUE (80+ IDIOMAS) -->
+  <script type='text/javascript'>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es,fr,de,it,ja,ko,zh-CN,ar,ru,hi,pt',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit' type='text/javascript'/>
+</body>
+</html>

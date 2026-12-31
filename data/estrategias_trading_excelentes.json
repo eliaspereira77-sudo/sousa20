@@ -1,0 +1,66 @@
+[
+    {
+        "original": {
+            "nome": "Comprar Meme Coin porque influencer falou",
+            "descricao": "Entrar com 50% da banca em uma moeda nova sem stop-loss, esperando fazer 100x."
+        },
+        "nivel": "EXCELENCIA_INSTITUCIONAL",
+        "data_geracao": "2026-10-07T09:50:41.368498",
+        "aprimoramentos_operacionais": [
+            "BACKTESTING OBRIGATÓRIO: A estratégia deve ser codificada e testada em dados históricos (mínimo 2 anos) usando Python (SOUSA COMPUTER).",
+            "ANÁLISE ON-CHAIN + TÉCNICA: Não olhar apenas o gráfico. Usar dados de fluxo de exchanges e whale wallets (ferramentas gratuitas) para confirmar a tese."
+        ],
+        "blindagem_de_risco": [
+            "Cálculo de Posição: Tamanho da posição = (Capital Total * 0.01) / Distância do Stop-Loss.",
+            "Drawdown Máximo: Se a estratégia perder 5% do capital em um mês, ela é pausada automaticamente para reavaliação."
+        ],
+        "checklist_compliance": [
+            {
+                "categoria": "gestao_de_risco",
+                "regra": "Nunca arriscar mais de 1% a 2% do capital total por operação.",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "gestao_de_risco",
+                "regra": "Stop-loss é OBRIGATÓRIO e inegociável em toda entrada.",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "gestao_de_risco",
+                "regra": "Relação Risco:Retorno (R:R) mínima de 1:2 para qualquer operação.",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "compliance_fiscal_brasil",
+                "regra": "Declaração obrigatória à Receita Federal se vendas mensais > R$ 35.000 (cripto) ou qualquer valor (day trade).",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "compliance_fiscal_brasil",
+                "regra": "Manter registro histórico de todas as notas de corretagem (DARF gerado se houver lucro tributável).",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "compliance_fiscal_brasil",
+                "regra": "Evitar exchanges não regulamentadas ou tokens sem auditoria de contrato inteligente (honeypots).",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "ferramentas_custo_zero",
+                "regra": "Usar APIs gratuitas (CoinGecko, Binance) em vez de indicadores pagos.",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "ferramentas_custo_zero",
+                "regra": "Usar Python (pandas, ccxt, backtrader) para backtesting em vez de comprar 'sinais'.",
+                "status": "VERIFICADO_E_ALINHADO"
+            },
+            {
+                "categoria": "ferramentas_custo_zero",
+                "regra": "Paper Trading (conta demo) é obrigatório por 30 dias antes de qualquer capital real.",
+                "status": "VERIFICADO_E_ALINHADO"
+            }
+        ],
+        "status_final": "APROVADO_PARA_PAPER_TRADING"
+    }
+]

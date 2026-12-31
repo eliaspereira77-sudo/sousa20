@@ -1,0 +1,36 @@
+﻿{
+    "METADADOS":  {
+                      "STATUS":  "✅ ATIVA",
+                      "NOME":  "SINCRONIZADOR TRIPLA SOUSA 2.0",
+                      "DATA":  "11/10/2026",
+                      "FUNDADOR":  "Dionisio Lima",
+                      "VERSAO":  "v1.0"
+                  },
+    "PASTAS_SINCRONIZADAS":  [
+                                 "01_CORE          — Coração do sistema, padrões, integrações",
+                                 "marketingskills   — 50+ habilidades de marketing",
+                                 "agentes           — Definições e missões",
+                                 "scripts           — Ferramentas e automações",
+                                 "docs              — Conhecimento acumulado"
+                             ],
+    "CAMINHOS":  {
+                     "MARKETING_SKILLS":  {
+                                              "DESTINO_PC":  "C:\\Users\\Dionisio Lima\\OneDrive\\Área de Trabalho\\SOUSA_2.0_PRODUCAO\\01_CORE\\MARKETING_SKILLS",
+                                              "DESTINO_NUVEM":  "C:\\Users\\Dionisio Lima\\OneDrive\\Área de Trabalho\\SOUSA_2.0_PRODUCAO\\marketingskills",
+                                              "DESTINO_ANDROID":  "/data/data/com.termux/files/home/sousa20/01_CORE/MARKETING_SKILLS",
+                                              "ORIGEM":  "C:\\Users\\Dionisio Lima\\OneDrive\\Área de Trabalho\\SOUSA_2.0_PRODUCAO\\marketingskills"
+                                          },
+                     "NUVEM_ONEDRIVE":  "C:\\Users\\Dionisio Lima\\OneDrive\\Área de Trabalho\\SOUSA_2.0_PRODUCAO",
+                     "PC_LOCAL":  "C:\\Users\\Dionisio Lima\\OneDrive\\Área de Trabalho\\SOUSA_2.0_PRODUCAO",
+                     "ANDROID_TERMUX":  "/data/data/com.termux/files/home/sousa20"
+                 },
+    "REGRAS":  [
+                   "☁️ OneDrive é a ponte central — tudo passa por aqui",
+                   "📱 Termux lê diretamente da pasta sincronizada",
+                   "💻 PC trabalha, salva → Nuvem atualiza → Celular recebe",
+                   "🔄 Bidirecional: alteração no celular também chega ao PC",
+                   "📂 marketingskills integrado em TODOS os ambientes ao mesmo tempo",
+                   "👑 O Fundador trabalha de onde quiser — tudo sincronizado",
+                   "🛡️ Nada é perdido. Tudo é salvo. Tudo é SEU."
+               ]
+}

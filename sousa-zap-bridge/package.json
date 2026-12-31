@@ -1,0 +1,12 @@
+﻿{
+  "name": "sousa-zap-bridge",
+  "version": "1.0.0",
+  "description": "Copiloto WhatsApp SOUSA 2.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

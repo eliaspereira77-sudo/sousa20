@@ -1,0 +1,39 @@
+﻿{
+  "lei": "SSOT_UNICA_FONTE_DA_VERDADE",
+  "regra_custo": "0800",
+  "governanca": "SOUSA_GUARDIAN",
+  "fundador": "Elias Pereira de Sousa",
+  "atualizado_em": "2026-11-29T17:58:00-03:00",
+  "projetos_ativos_oficiais": {
+    "sousa_sphere": {
+      "nome_oficial": "SOUSA Sphere",
+      "nomes_aposentados_proibidos": ["SOUSA Connect", "Souza Connect", "Souza Esfirra", "Soul Spire"],
+      "dominio": "https://sousasphere.com",
+      "descricao": "Rede social soberana com Sousa Messenger integrado, arquitetura dos 10 Mundos, autenticacao multicanal (E-mail, WhatsApp, SMS) e armazenamento plug-and-play (excluindo perfis externos como Josue Paz).",
+      "agente_enciclopedia": {
+        "nome": "Agente Saber/Conhecimento (@Saber)",
+        "escopo": "Enciclopedia Viva com acesso aberto ao saber global, protegendo e isolando todos os ativos privados do Fundador",
+        "middleware_seguranca": "saber_guard.py"
+      },
+      "identidade_visual": {
+        "fundo": "#FFFFFF",
+        "azul_soberano": "#0A1642",
+        "dourado": "#FFD700"
+      },
+      "links_permanentes": [
+        "https://www.sousa20cronos.com.br",
+        "https://eliaspereiradesousa77.blogspot.com"
+      ]
+    },
+    "sousa_20_cronos": {
+      "nome_oficial": "Sousa 20 Cronos",
+      "dominio": "https://www.sousa20cronos.com.br",
+      "escopo": "Portal historico-cultural multilingue cobrindo 100 anos (1926 a 2026) em 80 paises com Enciclopedia Viva por pais e decada.",
+      "radios_integradas": "sousa_radios_80_nacoes.py (Programacao Geral + Musica Sacra/Gospel)",
+      "trava_de_voz_mestre": {
+        "arquivo_obrigatorio": "voz_mestre_elias.wav",
+        "regra": "Usar EXCLUSIVAMENTE a voz masculina clonada do Fundador em portugues e em todos os 80 idiomas suportados. Proibido qualquer fallback para voz feminina do navegador."
+      }
+    }
+  }
+}

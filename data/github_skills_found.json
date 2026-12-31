@@ -1,0 +1,50 @@
+[
+    {
+        "nome": "public-apis",
+        "descricao": "A collective list of free APIs",
+        "url": "https://github.com/public-apis/public-apis",
+        "stars": 486652,
+        "forks": 53827,
+        "linguagem": "python",
+        "licenca": "mit",
+        "compatibilidade": "ALTA",
+        "sugestao_integracao": "Avaliar manualmente para possível integração",
+        "data_busca": "2026-10-07T08:48:16.079522"
+    },
+    {
+        "nome": "langflow",
+        "descricao": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+        "url": "https://github.com/langflow-ai/langflow",
+        "stars": 155555,
+        "forks": 10190,
+        "linguagem": "python",
+        "licenca": "mit",
+        "compatibilidade": "ALTA",
+        "sugestao_integracao": "Integrar como novo agente no Orquestrador Principal",
+        "data_busca": "2026-10-07T08:46:39.362605"
+    },
+    {
+        "nome": "langchain",
+        "descricao": "The agent engineering platform.",
+        "url": "https://github.com/langchain-ai/langchain",
+        "stars": 147524,
+        "forks": 24720,
+        "linguagem": "python",
+        "licenca": "mit",
+        "compatibilidade": "ALTA",
+        "sugestao_integracao": "Integrar como novo agente no Orquestrador Principal",
+        "data_busca": "2026-10-07T08:46:39.362614"
+    },
+    {
+        "nome": "awesome-llm-apps",
+        "descricao": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "stars": 140913,
+        "forks": 20710,
+        "linguagem": "python",
+        "licenca": "apache-2.0",
+        "compatibilidade": "ALTA",
+        "sugestao_integracao": "Integrar como novo agente no Orquestrador Principal",
+        "data_busca": "2026-10-07T08:48:16.079555"
+    }
+]

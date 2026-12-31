@@ -1,0 +1,1 @@
+﻿import urllib.request, json; u="http://localhost:11434/api/generate"; p={"model":"sousa-ia-local:latest","prompt":"Ecos do Sousa 2.0: Confirme o status.","stream":False}; req=urllib.request.Request(u, data=json.dumps(p).encode("utf-8"), headers={"Content-Type":"application/json"}); resp=urllib.request.urlopen(req); print(json.loads(resp.read().decode("utf-8")).get("response"))

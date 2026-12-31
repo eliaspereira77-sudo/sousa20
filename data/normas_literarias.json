@@ -1,0 +1,17 @@
+{
+    "direitos_autorais_brasil": "Lei 9.610/98",
+    "normas_abnt": [
+        "NBR 6023 (Referências)",
+        "NBR 10520 (Citações)",
+        "NBR 14724 (Trabalhos Acadêmicos)"
+    ],
+    "normas_internacionais": [
+        "Chicago Manual of Style (17th Ed.)",
+        "ISO 2108 (ISBN)"
+    ],
+    "formatos_digitais": [
+        "EPUB 3.0",
+        "PDF/A (Arquivamento)",
+        "MOBI/KPF"
+    ]
+}

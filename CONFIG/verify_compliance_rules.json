@@ -1,0 +1,15 @@
+{
+    "sistema": "SOUSA 2.0 - SOUSA IA SOBERANO",
+    "compliance_target": "YouTube & Google APIs",
+    "diretrizes_algoritmicas": {
+        "politica_conteudo_repetitivo": "Bloqueio preventivo de automações em massa sem variação de fingerprint.",
+        "direitos_autorais_audio": "Verificação obrigatória de trilhas livres de flag (ex: áudio soberano sintetizado via Piper/XTTS).",
+        "transparencia_metadata": "Sanitização de descrições para evitar termos gatilho de restrição algorítmica.",
+        "limite_taxa_requisicoes": "Intervalo inteligente de espaçamento entre uploads para imitar comportamento orgânico humano."
+    },
+    "traves_juridicas_e_seguranca": {
+        "protecao_menores": "Conformidade estrita com COPPA e diretrizes educacionais.",
+        "monetizacao_segura": "Eliminação de ganchos enganosos (clickbait agressivo) nos títulos e thumbnails."
+    },
+    "status": "Sincronizado e Blindado com Sucesso"
+}

@@ -1,0 +1,14 @@
+﻿{
+    "package":  "com.holding.sousa20",
+    "name":  "SOUSA 2.0",
+    "launcherName":  "SOUSA 2.0",
+    "display":  "standalone",
+    "themeColor":  "#D4AF37",
+    "navigationColor":  "#0A1F44",
+    "navigationColorDark":  "#050508",
+    "navigationDividerColor":  "#D4AF37",
+    "backgroundColor":  "#0A1F44",
+    "enableSiteSettingsShortcut":  false,
+    "isChromeOSOnly":  false,
+    "webManifestUrl":  "https://sousa20.holding.com/frontend/manifest.json"
+}

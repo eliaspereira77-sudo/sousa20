@@ -1,0 +1,9 @@
+﻿{
+  "projeto": "viajante_metaverso_bug_piramide_negra",
+  "resolucao": "1080x1920",
+  "fps": 30,
+  "cenas": [
+    {"id": "cena_001", "capitulo": 1, "duracao_seg": 10, "titulo_tela": "Chegada pelo Portal", "narracao": "Portal dimensional aberto. Elias surge com a jaqueta SOUSA 2.0.", "audio_arquivo": "01_AUDIO/cena_001.wav", "fundo_visual": "02_ASSETS/Gemini_Generated_Image_0caba07048020100.jpeg", "efeito_fx": "portal"},
+    {"id": "cena_002", "capitulo": 1, "duracao_seg": 10, "titulo_tela": "O Estalar de Dedos", "narracao": "Com um simples gesto, o vórtice azul e dourado se acende atrás do Viajante do Metaverso.", "audio_arquivo": "01_AUDIO/cena_002.wav", "fundo_visual": "02_ASSETS/Gemini_Generated_Image_cee656485ac55416.jpeg", "efeito_fx": "portal"}
+  ]
+}

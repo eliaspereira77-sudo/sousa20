@@ -1,0 +1,1106 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:responsive='true' b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <title><data:blog.pageTitle/></title>
+  
+  <b:include data='blog' name='all-head-content'/>
+
+  <!-- Fontes Globais de Alta Performance & Ícones FontAwesome -->
+  <link href='https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap' rel='stylesheet'/>
+  <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
+
+  <b:skin><![CDATA[
+/* ==========================================================================
+   SOUSA 2.0 — LIVING TECH & TECNOLOGIA VIVA (GLOBAL EDITION)
+   Interface Canônica: Tecnologia Viva Retrô-Futurista (Edição Internacional)
+   Autor: Elias Pereira de Sousa (EMEF Dionisio Lima / UNOPAR / Google Dev Program)
+   Blog Oficial: https://eliaspereiradesousa77.blogspot.com
+   ========================================================================== */
+
+:root {
+  --bg-dark: #0a0c10;
+  --card-bg: #121620;
+  --card-border: #1f2738;
+  --gold: #d4af37;
+  --gold-glow: rgba(212, 175, 55, 0.4);
+  --neon-blue: #00d2ff;
+  --text-main: #f0f4f8;
+  --text-muted: #94a3b8;
+  --accent: #38bdf8;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(0, 210, 255, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
+}
+
+a { color: var(--neon-blue); text-decoration: none; transition: all 0.3s ease; }
+a:hover { color: var(--gold); text-shadow: 0 0 8px var(--gold-glow); }
+
+header.global-header {
+  background: linear-gradient(180deg, #0f141f 0%, #0a0c10 100%);
+  border-bottom: 2px solid var(--gold);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), 0 0 15px var(--gold-glow);
+  padding: 20px 0 10px;
+  position: relative;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand-box h1 {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(212, 175, 55, 0.5);
+}
+
+.brand-box .tagline {
+  font-size: 0.85rem;
+  color: var(--neon-blue);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.global-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#google_translate_element {
+  background: #161c28;
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--card-border);
+}
+
+.social-capsule {
+  display: flex;
+  gap: 10px;
+}
+
+.social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #161c28;
+  border: 1px solid var(--card-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-main);
+  font-size: 0.9rem;
+}
+.social-btn:hover {
+  background: var(--gold);
+  color: #000;
+  transform: translateY(-2px);
+}
+
+nav.time-tunnel-nav {
+  background: #111520;
+  border-bottom: 1px solid var(--card-border);
+  padding: 10px 0;
+}
+
+.time-tunnel-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  scrollbar-width: thin;
+}
+
+.tunnel-pill {
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #161b26;
+  border: 1px solid var(--card-border);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tunnel-pill:hover, .tunnel-pill.active {
+  background: linear-gradient(135deg, rgba(212,175,55,0.2) 0%, rgba(0,210,255,0.2) 100%);
+  border-color: var(--gold);
+  color: #fff;
+}
+
+.layout-wrapper {
+  max-width: 1200px;
+  margin: 30px auto 100px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 30px;
+}
+
+@media(max-width: 900px) {
+  .layout-wrapper { grid-template-columns: 1fr; }
+}
+
+.main-feed { min-width: 0; }
+
+.post-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 25px;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6), 0 0 15px rgba(212, 175, 55, 0.15);
+}
+
+.post-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid var(--neon-blue);
+  color: var(--neon-blue);
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.post-card h2.post-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+
+.post-card h2.post-title a { color: #fff; }
+.post-card h2.post-title a:hover { color: var(--gold); }
+
+.post-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.post-body {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.sidebar { display: flex; flex-direction: column; gap: 25px; }
+
+.widget-box {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.widget-title {
+  font-family: var(--font-heading);
+  color: var(--gold);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--card-border);
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.author-card {
+  text-align: center;
+}
+
+.author-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 15px var(--gold-glow);
+  margin: 0 auto 12px;
+  object-fit: cover;
+}
+
+.author-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.author-title {
+  font-size: 0.8rem;
+  color: var(--neon-blue);
+  margin-bottom: 10px;
+}
+
+.author-bio {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+.retro-player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(10, 12, 16, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 2px solid var(--gold);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.8), 0 0 10px var(--gold-glow);
+  z-index: 1000;
+  padding: 10px 20px;
+}
+
+.player-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.player-track-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-vinyl-icon {
+  font-size: 1.8rem;
+  color: var(--gold);
+  animation: spinVinyl 5s linear infinite;
+}
+
+@keyframes spinVinyl {
+  100% { transform: rotate(360deg); }
+}
+
+.track-details .track-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.track-details .track-station {
+  font-size: 0.75rem;
+  color: var(--neon-blue);
+}
+
+.player-controls audio {
+  height: 36px;
+  outline: none;
+  filter: invert(0.9) hue-rotate(180deg);
+}
+
+@media(max-width: 600px) {
+  .player-inner { flex-direction: column; gap: 8px; text-align: center; }
+  .player-controls audio { width: 100%; }
+}
+
+
+/* ==========================================================================
+   SOUSA 2.0 — LIVING TECH & TECNOLOGIA VIVA (GLOBAL NOSTALGIA EDITION)
+   Módulo: "A Trilha Sonora do Seu Ano & Túnel Temporal Tecnológico"
+   Autor: Elias Pereira de Sousa (EMEF Dionisio Lima / UNOPAR / Google Dev Program)
+   Blog Oficial: https://eliaspereiradesousa77.blogspot.com
+   ========================================================================== */
+
+/* CONTAINER PRINCIPAL DO MÓDULO NOSTALGIA INTERATIVO */
+.nostalgia-time-capsule {
+  background: linear-gradient(135deg, #0d121d 0%, #171d2b 100%);
+  border: 1.5px solid var(--gold);
+  border-radius: 14px;
+  padding: 24px;
+  margin: 25px 0 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6), 0 0 15px rgba(212, 175, 55, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.nostalgia-time-capsule::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(0, 210, 255, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.nostalgia-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  padding-bottom: 10px;
+}
+
+.nostalgia-header i {
+  font-size: 1.6rem;
+  color: var(--gold);
+}
+
+.nostalgia-header h3 {
+  font-family: var(--font-heading);
+  color: #fff;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.nostalgia-desc {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* FORMULÁRIO INTERATIVO: ANO + PAÍS */
+.nostalgia-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+@media(max-width: 640px) {
+  .nostalgia-form { grid-template-columns: 1fr; }
+}
+
+.nostalgia-select, .nostalgia-input {
+  background: #0a0c10;
+  border: 1px solid var(--card-border);
+  color: #f0f4f8;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.nostalgia-select:focus, .nostalgia-input:focus {
+  border-color: var(--neon-blue);
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.25);
+}
+
+.nostalgia-btn {
+  background: linear-gradient(135deg, var(--gold) 0%, #b89228 100%);
+  color: #05080e;
+  font-weight: 700;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.nostalgia-btn:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 0 15px var(--gold-glow);
+  transform: translateY(-2px);
+}
+
+/* PAINEL DE RESULTADO: A MÚSICA & O SALTO TECNOLÓGICO */
+.nostalgia-result-card {
+  margin-top: 20px;
+  background: #090c13;
+  border: 1px solid rgba(0, 210, 255, 0.3);
+  border-radius: 10px;
+  padding: 18px;
+  display: none;
+  animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media(max-width: 640px) {
+  .result-grid { grid-template-columns: 1fr; }
+}
+
+.result-block {
+  background: #111520;
+  border-left: 3px solid var(--gold);
+  padding: 12px 14px;
+  border-radius: 4px;
+}
+
+.result-block.tech {
+  border-left-color: var(--neon-blue);
+}
+
+.result-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.result-value {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.result-detail {
+  font-size: 0.82rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+  ]]></b:skin>
+</head>
+
+<body>
+  <!-- CABEÇALHO GLOBAL -->
+  <header class='global-header'>
+    <div class='header-inner'>
+      <div class='brand-box'>
+        <h1>TECNOLOGIA VIVA</h1>
+        <div class='tagline'>LIVING TECH • SOUSA 2.0 GLOBAL PORTAL</div>
+      </div>
+
+      <div class='global-actions'>
+        <!-- SELETOR DE IDIOMAS GOOGLE TRANSLATE (80+ PAÍSES) -->
+        <div id='google_translate_element'/>
+
+        <!-- SATÉLITES SOCIAIS OFICIAIS -->
+        <div class='social-capsule'>
+          <a class='social-btn' href='https://www.instagram.com/eliasdesousa1977/' target='_blank' title='Instagram Autoridade'><i class='fab fa-instagram'/></a>
+          <a class='social-btn' href='https://www.instagram.com/pereiradesousaelias/' target='_blank' title='Instagram Projetos'><i class='fas fa-code'/></a>
+          <a class='social-btn' href='https://www.youtube.com/@EliasPereiradeSousa1977' target='_blank' title='YouTube Oficial'><i class='fab fa-youtube'/></a>
+          <a class='social-btn' href='https://k.kwai.com/u/@ELIASNOSTALGIA/CVvZTGEb' target='_blank' title='Kwai Nostalgia'><i class='fas fa-tv'/></a>
+          <a class='social-btn' href='https://www.tiktok.com/@elias.sousa108' target='_blank' title='TikTok Oficial'><i class='fab fa-tiktok'/></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA "TÚNEL DO TEMPO" & CLUSTERS DE CONTEÚDO RETRÔ-FUTURISTA -->
+  <nav class='time-tunnel-nav'>
+    <div class='time-tunnel-inner'>
+      <a class='tunnel-pill active' href='/'><i class='fas fa-globe'/> Global Feed</a>
+      <a class='tunnel-pill' href='/search/label/IA%20Gratuita%200800'><i class='fas fa-robot'/> Free AI 0800</a>
+      <a class='tunnel-pill' href='/search/label/Desenvolvimento%20%26%20ADS'><i class='fas fa-laptop-code'/> Software &amp; ADS</a>
+      <a class='tunnel-pill' href='/search/label/Automa%C3%A7%C3%A3o%20%26%20No-Code'><i class='fas fa-bolt'/> No-Code Sync</a>
+      <a class='tunnel-pill' href='/search/label/Futuro%20da%20Tecnologia'><i class='fas fa-satellite'/> Future Tech</a>
+      <a class='tunnel-pill' href='https://k.kwai.com/u/@ELIASNOSTALGIA/CVvZTGEb' target='_blank'><i class='fas fa-history'/> Acervo Nostalgia</a>
+    </div>
+  </nav>
+
+  <!-- ESTRUTURA CENTRAL -->
+  <div class='layout-wrapper'>
+    <!-- FEED DE ARTIGOS -->
+    <main class='main-feed'>
+
+      <!-- MÓDULO INTERATIVO: MÁQUINA DO TEMPO 100 ANOS (1926 - 2026) -->
+      <!-- ==========================================================================
+     MÓDULO INTERATIVO: MÁQUINA DO TEMPO DOS ÚLTIMOS 100 ANOS (1926 — 2026)
+     Música, Cantor, Filme, Desenho, Comercial, Esporte, Notícia & Salto da Tecnologia
+     Autor: Elias Pereira de Sousa (Tecnologia Viva / SOUSA 2.0)
+     ========================================================================== -->
+
+<section class="nostalgia-time-capsule">
+  <div class="nostalgia-header">
+    <i class="fas fa-history" style="font-size: 1.8rem; color: var(--gold);"></i>
+    <div>
+      <h3>Máquina do Tempo: 100 Anos de Memória &amp; Tecnologia (1926 — 2026)</h3>
+      <p style="font-size: 0.82rem; color: var(--neon-blue); margin-top: 2px;">
+        Do rádio de madeira a galena dos anos 20 até a inteligência artificial soberana de hoje
+      </p>
+    </div>
+  </div>
+
+  <p class="nostalgia-desc">
+    Viaje por um século inteiro de história humana. Selecione a sua região e digite qualquer ano entre <strong>1926 e 2026</strong> (com destaque especial para os Anos de Ouro da década de 80). Descubra a música, os ídolos, os filmes de matinê, os desenhos de infância, os jingles de TV e rádio, os títulos esportivos e o paralelo da evolução tecnológica da época com os dias atuais:
+  </p>
+
+  <div class="nostalgia-form">
+    <select id="nostalgia-pais" class="nostalgia-select">
+      <option value="BR">🇧🇷 Brasil (História Cultural, Rádio Nacional, Rock &amp; Futebol)</option>
+      <option value="US">🇺🇸 Estados Unidos &amp; Canadá (Hollywood, Billboard, Jazz, Rock &amp; NFL/NBA)</option>
+    </select>
+
+    <input type="number" id="nostalgia-ano" class="nostalgia-input" placeholder="Digite o ano (ex: 1958, 1970, 1984, 1994...)" min="1926" max="2026" value="1984">
+
+    <button type="button" class="nostalgia-btn" onclick="consultarSeculoTemporal()">
+      <i class="fas fa-play"></i> Viajar no Século
+    </button>
+  </div>
+
+  <!-- CARTÃO DE RESPOSTA SECULAR 360° -->
+  <div id="nostalgia-result" class="nostalgia-result-card">
+    <div style="margin-bottom: 15px; border-bottom: 1px solid rgba(0, 210, 255, 0.25); padding-bottom: 8px;">
+      <span id="res-era-titulo" style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--gold); font-weight: bold;">
+        Anos 80: A Década de Ouro do Rock Brasil e dos Sintetizadores
+      </span>
+    </div>
+
+    <div class="result-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+      
+      <!-- 1. MÚSICA & HIT DA DÉCADA -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-music" style="color: var(--gold);"></i> Música Que Marcava Época</div>
+        <div id="res-musica" class="result-value">Como Eu Quero — Kid Abelha</div>
+        <div class="result-detail">As vitrolas nas salas de estar e as gravações em fitas cassete no rádio.</div>
+      </div>
+
+      <!-- 2. CANTOR / BANDA EM ALTA -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-microphone-alt" style="color: var(--gold);"></i> Cantor / Artista em Alta</div>
+        <div id="res-cantor" class="result-value">Cazuza, Renato Russo e Titãs</div>
+        <div class="result-detail">Lotando shows, programas de auditório e paradas de sucesso.</div>
+      </div>
+
+      <!-- 3. FILME NOS CINEMAS -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-film" style="color: var(--gold);"></i> Cinema &amp; Telonas</div>
+        <div id="res-filme" class="result-value">De Volta para o Futuro / E.T.</div>
+        <div class="result-detail">Cinemas de rua com filas na calçada e o auge das fitas nas locadoras.</div>
+      </div>
+
+      <!-- 4. DESENHO / SÉRIE ANIMADA -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-tv" style="color: var(--gold);"></i> Desenho / Programa de TV</div>
+        <div id="res-desenho" class="result-value">Caverna do Dragão / Jaspion &amp; Daileon</div>
+        <div class="result-detail">Os programas infantis e clássicos da TV que marcaram gerações.</div>
+      </div>
+
+      <!-- 5. COMERCIAL INESQUECÍVEL -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-bullhorn" style="color: var(--gold);"></i> Comercial Clássico de TV/Rádio</div>
+        <div id="res-comercial" class="result-value">Pipoca e Guaraná Antarctica</div>
+        <div class="result-detail">Jingles e bordões históricos que todos sabiam cantar.</div>
+      </div>
+
+      <!-- 6. CAMPEÃO DO ESPORTE -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-trophy" style="color: var(--gold);"></i> Conquista Esportiva Marcante</div>
+        <div id="res-campeao" class="result-value">Flamengo 1981 / Grêmio 1983 / Fluminense 1984</div>
+        <div class="result-detail">Estádios lotados de geral a arquibancada com radinhos colados no ouvido.</div>
+      </div>
+
+      <!-- 7. NOTÍCIA RELEVANTE NO PAÍS OU NO MUNDO -->
+      <div class="result-block">
+        <div class="result-label"><i class="fas fa-newspaper" style="color: var(--gold);"></i> Fato Histórico Marcante</div>
+        <div id="res-noticia" class="result-value">Diretas Já e a Nova República</div>
+        <div class="result-detail">Momentos que definiram os rumos da sociedade e da cultura.</div>
+      </div>
+
+      <!-- 8. O SALTO TECNOLÓGICO: DAQUELA ÉPOCA PARA HOJE -->
+      <div class="result-block tech" style="grid-column: 1 / -1; border-left: 4px solid var(--neon-blue); background: #0c121e;">
+        <div class="result-label"><i class="fas fa-microchip" style="color: var(--neon-blue);"></i> O Salto da Tecnologia (Aquele Ano x Inteligência Artificial Hoje)</div>
+        <div id="res-tech" class="result-value" style="color: var(--neon-blue); margin-bottom: 6px;">
+          Microcomputadores de 8 bits com fitas cassete e discos de vinil.
+        </div>
+        <div id="res-hoje" class="result-detail" style="font-size: 0.9rem; color: #f0f4f8;">
+          Hoje qualquer desenvolvedor tem na palma da mão um ecossistema autônomo conectado ao mundo inteiro.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+      <b:section class='main' id='main' showaddelement='yes'>
+        <b:widget id='Blog1' locked='true' title='Postagens no blog' type='Blog'>
+          <b:includable id='main' var='top'>
+            <b:loop values='data:posts' var='post'>
+              <article class='post-card'>
+                <span class='post-badge'>Living Tech • Global Insight</span>
+                <h2 class='post-title'>
+                  <a expr:href='data:post.url'><data:post.title/></a>
+                </h2>
+                <div class='post-meta'>
+                  <span><i class='far fa-calendar-alt'/> <data:post.dateHeader/></span>
+                  <span><i class='far fa-user'/> Elias Pereira de Sousa</span>
+                </div>
+                <div class='post-body'>
+                  <data:post.body/>
+                </div>
+              </article>
+            </b:loop>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </main>
+
+    <!-- SIDEBAR COM PERFIL SOBERANO & WIDGETS -->
+    <aside class='sidebar'>
+      <!-- WIDGET AUTOR CANÔNICO -->
+      <div class='widget-box author-card'>
+        <div class='widget-title'><i class='fas fa-user-astronaut'/> Chief Architect</div>
+        <img alt='Elias Pereira de Sousa' class='author-avatar' src='https://avatars.githubusercontent.com/u/108502591?v=4'/>
+        <div class='author-name'>Elias Pereira de Sousa</div>
+        <div class='author-title'>Developer @ EMEF Dionisio Lima | ADS UNOPAR</div>
+        <p class='author-bio'>
+          De Itinga do Pará para o mundo. Integrando vivências acadêmicas da UNOPAR e atuação profissional na EMEF Dionisio Lima sob incentivo da Gestora Olga Dias Lima. Membro do Google Developer Program com domínio em Android, Python e arquiteturas de IA soberana a custo zero (Regra 0800).
+        </p>
+        <div class='social-capsule' style='justify-content: center;'>
+          <a class='social-btn' href='https://www.instagram.com/eliasdesousa1977/' target='_blank' title='Instagram Autoridade'><i class='fab fa-instagram'/></a>
+          <a class='social-btn' href='https://www.instagram.com/pereiradesousaelias/' target='_blank' title='Instagram Projetos'><i class='fas fa-code'/></a>
+          <a class='social-btn' href='https://github.com/eliaspereira77-sudo' target='_blank' title='GitHub Oficial'><i class='fab fa-github'/></a>
+        </div>
+      </div>
+
+      <!-- WIDGET CARTA DE NAVEGAÇÃO INTERNACIONAL -->
+      <div class='widget-box'>
+        <div class='widget-title'><i class='fas fa-satellite-dish'/> Global Transmission</div>
+        <p style='font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px;'>
+          Transmissão contínua em 2 edições diárias para mais de 80 países (Americas, Europe, Asia, Africa, Middle East &amp; Oceania).
+        </p>
+        <div style='background: #111520; padding: 10px; border-radius: 6px; border: 1px solid var(--card-border); font-size: 0.8rem;'>
+          <div><i class='fas fa-check-circle' style='color: var(--neon-blue);'/> <strong>PT-BR:</strong> 08:00 BRT Diário</div>
+          <div style='margin-top: 5px;'><i class='fas fa-check-circle' style='color: var(--gold);'/> <strong>Global EN:</strong> Worldwide Syndication</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- REPRODUTOR MULTIMÍDIA FLUTUANTE RETRÔ (TECNOLOGIA VIVA SOUNDSCAPE) -->
+  <footer class='retro-player-bar'>
+    <div class='player-inner'>
+      <div class='player-track-info'>
+        <i class='fas fa-compact-disc player-vinyl-icon'/>
+        <div class='track-details'>
+          <div class='track-name'>Tecnologia Viva Soundscape • Stream Contínuo</div>
+          <div class='track-station'>Acervo Retrô &amp; Vintage Synthwave 0800</div>
+        </div>
+      </div>
+
+      <div class='player-controls'>
+        <audio controls='controls' preload='none'>
+          <source src='https://stream.zeno.fm/0r0xa792kwzuv' type='audio/mpeg'/>
+          Seu navegador não suporta reprodução de áudio.
+        </audio>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS EMBUTIDOS INTEGRALMENTE (ZERO DEPENDÊNCIA EXTERNA) -->
+  <script type='text/javascript'>
+  //<![CDATA[
+/**
+ * SOUSA 2.0 — LIVING TECH & TECNOLOGIA VIVA (GLOBAL EDITION)
+ * Componentes Dinâmicos: Rádio Retrô Soundscape & Tradução Global
+ * Autor: Elias Pereira de Sousa (EMEF Dionisio Lima / UNOPAR / Google Dev Program)
+ */
+
+document.addEventListener("DOMContentLoaded", function () {
+  console.log("SOUSA 2.0: Interface Tecnologia Viva Global inicializada.");
+
+  const audioElement = document.querySelector(".player-controls audio");
+  const vinylIcon = document.querySelector(".player-vinyl-icon");
+
+  if (audioElement && vinylIcon) {
+    audioElement.addEventListener("play", function () {
+      vinylIcon.style.animationPlayState = "running";
+    });
+    audioElement.addEventListener("pause", function () {
+      vinylIcon.style.animationPlayState = "paused";
+    });
+  }
+});
+
+
+/**
+ * SOUSA 2.0 — LIVING TECH & TECNOLOGIA VIVA (GLOBAL CENTURY EDITION)
+ * Motor da Máquina do Tempo dos Últimos 100 Anos (1926 — 2026)
+ * Autor: Elias Pereira de Sousa (EMEF Dionisio Lima / UNOPAR / Google Dev Program)
+ * Blog Oficial: https://eliaspereiradesousa77.blogspot.com
+ */
+
+const ACERVO_SECULO_COMPLETO = {
+  // BRASIL (1926 - 2026)
+  "BR": {
+    "1920s": {
+      "era_rotulo": "Anos 20: A Era de Ouro do Rádio a Galena e o Choro",
+      "musica": "Pelo Telefone (Donga) / Carinhoso (Pixinguinha)",
+      "cantor_alta": "Pixinguinha, Francisco Alves e Araci Cortes",
+      "filme": "O Ébrio / Cinema mudo nos primeiros cine-teatros de rua",
+      "desenho": "As Aventuras de Nhô Quim / Histórias em quadrinhos no Tico-Tico",
+      "comercial": "Pílulas de Vida do Dr. Ross / Sabonete Eucalol no rádio nascente",
+      "campeao": "Paulistano (com Arthur Friedenreich) / Vasco da Gama (Camisas Negras)",
+      "noticia": "Semana de Arte Moderna e a fundação das primeiras emissoras de rádio brasileiras",
+      "tech_epoca": "Receptores de rádio a galena, gramofones a manivela e discos mecânicos de 78 RPM",
+      "salto_hoje": "Hoje qualquer voz ou melodia histórica é restaurada por modelos de áudio neural em tempo real"
+    },
+    "1930s": {
+      "era_rotulo": "Anos 30: A Era das Grandes Vozes do Rádio Nacional",
+      "musica": "O Teu Cabelo Não Nega / Ta-hí (Carmen Miranda) / Aquarela do Brasil (Ary Barroso)",
+      "cantor_alta": "Carmen Miranda, Orlando Silva (O Cantor das Multidões) e Noel Rosa",
+      "filme": "Alô, Alô, Carnaval! / A Voz do Carnaval",
+      "desenho": "Primeiras tiras de jornais de quadrinhos e animações curtas de matinê",
+      "comercial": "Comercial do Biotônico Fontoura / Melhoral ('Melhoral é melhor e não faz mal')",
+      "campeao": "Fluminense / São Paulo da Floresta / Seleção na Copa de 1938 com Leônidas da Silva",
+      "noticia": "Revolução de 1930, Era Vargas e a inauguração do Cristo Redentor no Rio de Janeiro",
+      "tech_epoca": "Válvulas termiônicas em aparelhos de rádio de madeira maciça ocupando a sala",
+      "salto_hoje": "Hoje uma única interface digital transmite rádio e vídeo para 80+ países a custo zero"
+    },
+    "1940s": {
+      "era_rotulo": "Anos 40: As Rainhas do Rádio e o Cinema de Ouro",
+      "musica": "Asa Branca (Luiz Gonzaga) / Ai, Que Saudades da Amélia (Ataulfo Alves)",
+      "cantor_alta": "Luiz Gonzaga (O Rei do Baião), Dalva de Oliveira e Emilinha Borba",
+      "filme": "O Ébrio (Carlos Alberto) / As chanchadas iniciais da Atlântida Cinematográfica",
+      "desenho": "Zé Carioca (estreia nos cinemas com Walt Disney) / Pato Donald",
+      "comercial": "Cigarros Continental ('Quem sabe o que quer...') / Sonrisal",
+      "campeao": "Expresso da Vitória do Vasco da Gama (campeão sul-americano invicto de 1948)",
+      "noticia": "Participação da Força Expedicionária Brasileira (FEB) na Segunda Guerra Mundial na Itália",
+      "tech_epoca": "Surgimento dos primeiros computadores eletromecânicos gigantes a válvula (como o ENIAC nos EUA)",
+      "salto_hoje": "Hoje o processador no seu bolso consome menos de 5 watts e supera supercomputadores antigos"
+    },
+    "1950s": {
+      "era_rotulo": "Anos 50: O Nascimento da Televisão e a Bossa Nova",
+      "musica": "Chega de Saudade (João Gilberto) / Conceição (Cauby Peixoto)",
+      "cantor_alta": "João Gilberto, Cauby Peixoto, Angela Maria e Dorival Caymmi",
+      "filme": "O Cangaceiro (Lima Barreto) premiado em Cannes / Chanchadas de Oscarito e Grande Otelo",
+      "desenho": "Tom & Jerry nas primeiras transmissões de TV / O Amigo da Onça",
+      "comercial": "Comercial da Coca-Cola no Brasil / Cobertores Parahyba ('Já é hora de dormir...')",
+      "campeao": "Brasil Campeão Mundial de 1958 na Suécia (O mundo descobre Pelé e Garrincha)",
+      "noticia": "Inauguração da TV Tupi por Assis Chateaubriand e a construção planejada de Brasília",
+      "tech_epoca": "Invenção do transistor de silício e a chegada dos discos de vinil Long Play (LP) de 33 RPM",
+      "salto_hoje": "Hoje você armazena bibliotecas musicais centenárias em memória flash minúscula"
+    },
+    "1960s": {
+      "era_rotulo": "Anos 60: A Jovem Guarda, os Festivais e a Conquista da Lua",
+      "musica": "Quero Que Vá Tudo Pro Inferno (Roberto Carlos) / Pra Não Dizer Que Não Falei das Flores (Vandré)",
+      "cantor_alta": "Roberto Carlos, Elis Regina, Chico Buarque e Wilson Simonal",
+      "filme": "O Pagador de Promessas (Palma de Ouro em Cannes) / Deus e o Diabo na Terra do Sol",
+      "desenho": "Os Flintstones / Os Jetsons / Manda-Chuva na TV em preto e branco",
+      "comercial": "Comercial da Varig ('Estrela Brasileira no céu azul...') / Calhambeque Shell",
+      "campeao": "Santos de Pelé (Bicampeão Mundial de Clubes 1962/1963) / Brasil Bicampeão Mundial (1962)",
+      "noticia": "Inauguração oficial de Brasília, golpe de 1964 e o homem pisando na Lua com a missão Apollo 11",
+      "tech_epoca": "Circuitos integrados analógicos, fitas magnéticas de rolo e os primeiros cabos submarinos",
+      "salto_hoje": "Hoje a inteligência artificial analisa fotos da superfície lunar e terrestre com visão computacional"
+    },
+    "1970s": {
+      "era_rotulo": "Anos 70: A Era Disco, o Tri de 70 e os Festivais de MPB",
+      "musica": "Como Nossos Pais (Elis Regina) / Águas de Março (Tom & Elis) / Gita (Raul Seixas)",
+      "cantor_alta": "Elis Regina, Raul Seixas, Tim Maia, Secos & Molhados e Clara Nunes",
+      "filme": "Dona Flor e Seus Dois Maridos / Os Trapalhões no Planalto dos Macacos",
+      "desenho": "Pica-Pau e Chaves/Chapolin estreando na TV / Speed Racer",
+      "comercial": "Comercial dos Pôneis Coloridos / Shampoo Colorama / Bamerindus",
+      "campeao": "Seleção Brasileira Tricampeã Mundial no México em 1970 (O auge do futebol arte)",
+      "noticia": "Construção da Rodovia Transamazônica, Ponte Rio-Niterói e o milagre econômico",
+      "tech_epoca": "Invenção do microprocessador Intel 4004 e a estreia dos primeiros videogames como o Pong",
+      "salto_hoje": "Hoje motores de jogos hiper-realistas rodam direto no navegador com aceleração de hardware"
+    },
+    "1980s": {
+      "era_rotulo": "Anos 80: A Década de Ouro do Rock Brasil, Sintetizadores e Tokusatsu",
+      "musica": "Como Eu Quero (Kid Abelha) / Exagerado (Cazuza) / Eduardo e Mônica (Legião Urbana)",
+      "cantor_alta": "Cazuza, Renato Russo (Legião Urbana), Paulo Ricardo (RPM) e Titãs",
+      "filme": "De Volta para o Futuro / Os Trapalhões / E.T. - O Extraterrestre",
+      "desenho": "Caverna do Dragão / He-Man / Jaspion e Daileon / Cavaleiros do Zodíaco",
+      "comercial": "Pipoca e Guaraná Antarctica / Garoto Bombril / Valisère ('Primeiro sutiã')",
+      "campeao": "Flamengo Mundial 1981 / Grêmio Mundial 1983 / Coritiba 1985 / São Paulo 1986 / Bahia 1988",
+      "noticia": "Diretas Já, Nova República, Rock in Rio 1985 e a Constituição Cidadã de 1988",
+      "tech_epoca": "Computadores de 8 bits (TK85, MSX), fita cassete K7, disquetes de 5¼ e vinil",
+      "salto_hoje": "Hoje o robô SOUSAILEON executa rotinas autônomas no ecossistema SOUSA 2.0 sem digitação manual"
+    },
+    "1990s": {
+      "era_rotulo": "Anos 90: O Tetra de 94, o CD, os Mamonas e a Chegada da Internet",
+      "musica": "Pelados em Santos (Mamonas Assassinas) / Evidências (Chitãozinho & Xororó) / Anna Júlia (Los Hermanos)",
+      "cantor_alta": "Mamonas Assassinas, Zezé Di Camargo & Luciano, Skank e Paralamas",
+      "filme": "Central do Brasil (Fernanda Montenegro indicada ao Oscar) / Jurassic Park",
+      "desenho": "O Rei Leão / Castelo Rá-Tim-Bum / Pokémon / Dragon Ball Z",
+      "comercial": "Mamíferos da Parmalat / 'Não esqueça a minha Caloi' / Sukita com o Tiozão",
+      "campeao": "Brasil Tetracampeão Mundial nos EUA em 1994 / São Paulo Bicampeão Mundial (1992/1993)",
+      "noticia": "Plano Real estabilizando a moeda brasileira e a chegada da Internet comercial discada",
+      "tech_epoca": "Modems discados de 56 Kbps, disquetes de 3½, Windows 95 e a febre dos CDs multimídia",
+      "salto_hoje": "Hoje pipelines inteiras operam em nuvem com fibra óptica e redes 5G em qualquer cidade"
+    },
+    "2000s": {
+      "era_rotulo": "Anos 2000: O Penta de 2002, as Câmeras Digitais e o MP3",
+      "musica": "Festa (Ivete Sangalo) / Velha Infância (Tribalistas) / Dias Atrás (CPM 22)",
+      "cantor_alta": "Ivete Sangalo, Charlie Brown Jr., Los Hermanos e Pitty",
+      "filme": "Cidade de Deus (aclamado mundialmente) / Tropa de Elite / Matrix Reloaded",
+      "desenho": "Bob Esponja / Liga da Justiça / Três Espiãs Demais / Naruto",
+      "comercial": "Tartaruga da Brahma / Skol descendo redondo / Havaianas todo mundo usa",
+      "campeao": "Brasil Pentacampeão Mundial na Coreia/Japão em 2002 / Inter e São Paulo Mundiais",
+      "noticia": "Nascimento das redes sociais (Orkut, MSN Messenger) e a popularização dos celulares com câmera",
+      "tech_epoca": "Aparelhos de MP3 Player, pen-drives USB e o surgimento do YouTube e da Wikipédia",
+      "salto_hoje": "Hoje qualquer criador comanda canais globais e monetização em dólar de casa"
+    },
+    "2010s": {
+      "era_rotulo": "Anos 2010: A Era dos Smartphones, Redes Sociais e Streaming",
+      "musica": "Ai Se Eu Te Pego (Michel Teló — sucesso global) / Show das Poderosas (Anitta)",
+      "cantor_alta": "Anitta, Jorge & Mateus, Marília Mendonça e Gusttavo Lima",
+      "filme": "Tropa de Elite 2 / O Palhaço / Vingadores: Ultimato",
+      "desenho": "Apenas um Show / Hora de Aventura / O Incrível Mundo de Gumball",
+      "comercial": "Posto Ipiranga ('Pergunta lá no Posto Ipiranga') / Itaú 'Digitau'",
+      "campeao": "Corinthians Campeão Mundial em 2012 / Atlético Mineiro e Grêmio na Libertadores",
+      "noticia": "Copa do Mundo de 2014 no Brasil e a expansão massiva do WhatsApp e do 4G",
+      "tech_epoca": "Smartphones dominando 100% da rotina diária e plataformas de computação em nuvem AWS/Google",
+      "salto_hoje": "Hoje os modelos abertos de inteligência artificial substituem ferramentas pagas caras"
+    },
+    "2020s": {
+      "era_rotulo": "Anos 2020: A Revolução da Inteligência Artificial e a Soberania Digital",
+      "musica": "Música urbana, trap, sertanejo acústico e a volta nostálgica do pop retrô",
+      "cantor_alta": "Criadores multicanais, artistas independentes e inteligências neurais",
+      "filme": "Oppenheimer / Avatar: O Caminho da Água / Produções de streaming globais",
+      "desenho": "Arcane / Demon Slayer / Animações 3D foto-realistas com inteligência artificial",
+      "comercial": "Campanhas geradas com deepfakes éticos e inteligência artificial generativa",
+      "campeao": "Palmeiras, Flamengo e Fluminense campeões recentes da Libertadores / Ouro Olímpico",
+      "noticia": "A ascensão dos Large Language Models (LLMs), agentes autônomos e o blog Tecnologia Viva",
+      "tech_epoca": "Modelos de linguagem multimodal, agentes autônomos de código e computação quântica/edge",
+      "salto_hoje": "Hoje você opera a Holding SOUSA 2.0 com autonomia de 99,99% a custo estritamente zero (0800)"
+    }
+  },
+
+  // ESTADOS UNIDOS & CANADÁ (1926 - 2026)
+  "US": {
+    "1920s": {
+      "era_rotulo": "1920s: The Roaring Twenties, Jazz Age & Silent Screen",
+      "musica": "Rhapsody in Blue (George Gershwin) / West End Blues (Louis Armstrong)",
+      "cantor_alta": "Louis Armstrong, Bessie Smith e Al Jolson",
+      "filme": "The Jazz Singer (O Cantor de Jazz — primeiro filme falado, 1927) / Metropolis",
+      "desenho": "Steamboat Willie (Mickey Mouse estreia em 1928)",
+      "comercial": "Lucky Strike 'Reach for a Lucky instead of a sweet' radio ads",
+      "campeao": "New York Yankees (A lendária equipe de Babe Ruth e Lou Gehrig de 1927)",
+      "noticia": "Charles Lindbergh completa o primeiro voo transatlântico solo e o Crash de Wall Street em 1929",
+      "tech_epoca": "Invenção do tubo de raios catódicos de TV e gravadores eletromagnéticos",
+      "salto_hoje": "Hoje arquivos sonoros de 1920 são remasterizados digitalmente em alta definição em minutos"
+    },
+    "1930s": {
+      "era_rotulo": "1930s: Swing Era, Big Bands & The Golden Age of Hollywood",
+      "musica": "Sing, Sing, Sing (Benny Goodman) / Over the Rainbow (Judy Garland)",
+      "cantor_alta": "Benny Goodman, Billie Holiday e Bing Crosby",
+      "filme": "O Mágico de Oz / E o Vento Levou (1939) / Branca de Neve (1937)",
+      "desenho": "Popeye the Sailor / Betty Boop / Looney Tunes (Pernalonga)",
+      "comercial": "Wheaties 'Breakfast of Champions' / Ovaltine no rádio",
+      "campeao": "New York Yankees de Joe DiMaggio / Cavalo lendário Seabiscuit",
+      "noticia": "O New Deal de Franklin D. Roosevelt e as transmissões de rádio do 'Fireside Chats'",
+      "tech_epoca": "Radar militar, primeiros microscópios eletrônicos e teletipos",
+      "salto_hoje": "Hoje supercomputadores distribuídos em nuvem resolvem equações complexas instantaneamente"
+    },
+    "1940s": {
+      "era_rotulo": "1940s: Big Bands, The Crooners & Dawn of Electronic Computing",
+      "musica": "In the Mood (Glenn Miller) / White Christmas (Bing Crosby)",
+      "cantor_alta": "Frank Sinatra (A voz), Bing Crosby e Ella Fitzgerald",
+      "filme": "Cidadão Kane (Orson Welles) / Casablanca (1942)",
+      "desenho": "Tom & Jerry / Pato Donald / Capitão América nos quadrinhos",
+      "comercial": "Rosie the Riveter 'We Can Do It!' / War Bonds",
+      "campeao": "St. Louis Cardinals / Chicago Bears (NFL)",
+      "noticia": "Fim da Segunda Guerra Mundial, criação da ONU e lançamento do computador ENIAC",
+      "tech_epoca": "Primeiro computador eletrônico programável digital: ENIAC (pesando 30 toneladas)",
+      "salto_hoje": "Hoje um microcontrolador menor que um grão de arroz possui mais poder que o ENIAC"
+    },
+    "1950s": {
+      "era_rotulo": "1950s: The Birth of Rock 'n' Roll & Suburbia",
+      "musica": "Hound Dog / Jailhouse Rock (Elvis Presley) / Johnny B. Goode (Chuck Berry)",
+      "cantor_alta": "Elvis Presley (O Rei do Rock), Little Richard e Frank Sinatra",
+      "filme": "Cantando na Chuva / Juventude Transviada (James Dean)",
+      "desenho": "Cinderela / Peter Pan da Disney / Pernalonga na TV",
+      "comercial": "Marlboro Man / Campbell's Soup / Chesterfield cigarettes",
+      "campeao": "New York Yankees (dinastia de Mickey Mantle)",
+      "noticia": "Corrida Espacial com o lançamento do satélite Explorer 1 e a criação da NASA em 1958",
+      "tech_epoca": "Invenção do circuito integrado e os primeiros discos rígidos de computador (IBM RAMAC de 5 MB)",
+      "salto_hoje": "Hoje servidores virtuais armazenam terabytes e petabytes com redundância global e criptografia"
+    },
+    "1960s": {
+      "era_rotulo": "1960s: Motown, British Invasion, Psychedelia & The Moon Walk",
+      "musica": "I Want to Hold Your Hand (The Beatles) / Like a Rolling Stone (Bob Dylan)",
+      "cantor_alta": "The Beatles, The Beach Boys, Jimi Hendrix e Aretha Franklin",
+      "filme": "2001: Uma Odisseia no Espaço / Psicose (Alfred Hitchcock)",
+      "desenho": "Os Flintstones no horário nobre da TV / Homem-Aranha dos quadrinhos",
+      "comercial": "Volkswagen 'Think Small' (Mad Men era) / Alka-Seltzer",
+      "campeao": "Green Bay Packers de Vince Lombardi / Boston Celtics de Bill Russell (11 títulos)",
+      "noticia": "Discurso 'I Have a Dream' de Martin Luther King e Apollo 11 pousando na Lua em 1969",
+      "tech_epoca": "Criação da ARPANET (precursora da Internet) e desenvolvimento do sistema Unix",
+      "salto_hoje": "Hoje ferramentas de código aberto executam no Termux do seu smartphone sem custos"
+    },
+    "1970s": {
+      "era_rotulo": "1970s: Classic Rock, Disco Craze & The Microprocessor Revolution",
+      "musica": "Stayin' Alive (Bee Gees) / Hotel California (Eagles) / Bohemian Rhapsody (Queen)",
+      "cantor_alta": "Bee Gees, Led Zeppelin, Stevie Wonder e Elton John",
+      "filme": "O Poderoso Chefão (The Godfather, 1972) / Tubarão (Jaws) / Star Wars (1977)",
+      "desenho": "Scooby-Doo / Fat Albert / Super Amigos",
+      "comercial": "Coca-Cola 'I'd Like to Buy the World a Coke' / McDonald's Big Mac jingle",
+      "campeao": "Pittsburgh Steelers 'Steel Curtain' (4 Super Bowls) / Oakland Athletics",
+      "noticia": "Renúncia de Richard Nixon no caso Watergate e a fundação da Apple e da Microsoft",
+      "tech_epoca": "Lançamento do microprocessador 6502 e do computador pessoal Apple II",
+      "salto_hoje": "Hoje você constrói aplicações completas com auxílio de copilotos de inteligência artificial"
+    },
+    "1980s": {
+      "era_rotulo": "1980s: The MTV Era, Synthwave, Blockbusters & The Personal Computer",
+      "musica": "Billie Jean (Michael Jackson) / Jump (Van Halen) / Like a Virgin (Madonna)",
+      "cantor_alta": "Michael Jackson, Prince, Madonna e Bruce Springsteen",
+      "filme": "Back to the Future / E.T. / Ghostbusters / The Terminator",
+      "desenho": "Transformers / He-Man / G.I. Joe / Teenage Mutant Ninja Turtles",
+      "comercial": "Apple '1984' dirigido por Ridley Scott / Wendy's 'Where's the beef?'",
+      "campeao": "San Francisco 49ers de Joe Montana / Los Angeles Lakers 'Showtime'",
+      "noticia": "Queda do Muro de Berlim em 1989 e a conferência do Live Aid em 1985",
+      "tech_epoca": "Estreia do Apple Macintosh, do IBM PC com DOS e do padrão CD de música",
+      "salto_hoje": "Hoje a esteira autônoma de publicação conecta blogs e redes sociais em segundos"
+    },
+    "1990s": {
+      "era_rotulo": "1990s: Grunge, Hip-Hop Golden Era & The World Wide Web",
+      "musica": "Smells Like Teen Spirit (Nirvana) / Gangsta's Paradise (Coolio)",
+      "cantor_alta": "Nirvana, 2Pac, Mariah Carey e Backstreet Boys",
+      "filme": "Titanic / Pulp Fiction / Jurassic Park / The Matrix (1999)",
+      "desenho": "The Simpsons / Batman: The Animated Series / Rugrats",
+      "comercial": "Nike 'Just Do It' com Michael Jordan / Got Milk?",
+      "campeao": "Chicago Bulls de Michael Jordan (6 títulos na década)",
+      "noticia": "Nascimento comercial da Internet, criação do Google em 1998 e o boom das 'pontocom'",
+      "tech_epoca": "Navegador Netscape Navigator, Windows 95 e modems de discagem telefônica",
+      "salto_hoje": "Hoje conexões velozes entregam arquivos de alta densidade sem travas de tráfego"
+    },
+    "2000s": {
+      "era_rotulo": "2000s: The Digital Boom, iPod, Social Media & Modern Smartphones",
+      "musica": "Lose Yourself (Eminem) / Crazy in Love (Beyoncé) / In the End (Linkin Park)",
+      "cantor_alta": "Eminem, Beyoncé, Coldplay e Britney Spears",
+      "filme": "O Senhor dos Anéis / O Cavaleiro das Trevas / Avatar (2009)",
+      "desenho": "Avatar: A Lenda de Aang / Bob Esponja / South Park",
+      "comercial": "Apple 'Get a Mac' (PC vs Mac) / Budweiser 'Whassup?'",
+      "campeao": "New England Patriots de Tom Brady / Boston Red Sox quebrando a maldição em 2004",
+      "noticia": "Lançamento do iPhone em 2007 mudando para sempre a computação móvel humana",
+      "tech_epoca": "Aparelhos iPod, câmeras digitais compactas e redes Wi-Fi domésticas",
+      "salto_hoje": "Hoje o smartphone do fundador é uma estação de controle remoto soberana 24/7"
+    },
+    "2010s": {
+      "era_rotulo": "2010s: Streaming Wars, Mobile First & The Cloud Superpower",
+      "musica": "Rolling in the Deep (Adele) / Uptown Funk (Bruno Mars)",
+      "cantor_alta": "Taylor Swift, Drake, Ed Sheeran e Kendrick Lamar",
+      "filme": "Vingadores: Ultimato / Interestelar / A Origem (Inception)",
+      "desenho": "Rick and Morty / Gravity Falls / BoJack Horseman",
+      "comercial": "Old Spice 'The Man Your Man Could Smell Like' / Super Bowl viral ads",
+      "campeao": "Golden State Warriors de Stephen Curry (dinastia do basquete moderno)",
+      "noticia": "Expansão massiva da computação em nuvem e a explosão de apps de mobilidade e entrega",
+      "tech_epoca": "Processamento massivo em GPUs, redes 4G LTE e contêineres Docker",
+      "salto_hoje": "Hoje o ecossistema SOUSA 2.0 usa ferramentas abertas para eliminar mensalidades caras"
+    },
+    "2020s": {
+      "era_rotulo": "2020s: The Age of Generative AI, Robotics & Autonomous Systems",
+      "musica": "Pop eletrônico, Synthwave moderno e faixas com assistência de modelos neurais",
+      "cantor_alta": "The Weeknd, Taylor Swift e vozes geradas por inteligência artificial",
+      "filme": "Oppenheimer / Top Gun: Maverick / Duna",
+      "desenho": "Arcane / Spider-Man: Across the Spider-Verse",
+      "comercial": "Campanhas publicitárias hiper-personalizadas geradas com IA em tempo real",
+      "campeao": "Kansas City Chiefs de Patrick Mahomes (bicampeão consecutivo da NFL)",
+      "noticia": "A corrida global por inteligência artificial geral e o avanço da computação local",
+      "tech_epoca": "Modelos fundacionais abertos, inferência em borda (edge) e automação multimodal",
+      "salto_hoje": "Hoje qualquer desenvolvedor tem nas mãos o poder de uma empresa inteira sem sair de casa"
+    }
+  }
+};
+
+function consultarSeculoTemporal() {
+  const anoInput = parseInt(document.getElementById("nostalgia-ano").value.trim(), 10) || 1984;
+  const paisSelect = document.getElementById("nostalgia-pais").value;
+  const resultCard = document.getElementById("nostalgia-result");
+
+  const dadosPais = ACERVO_SECULO_COMPLETO[paisSelect] || ACERVO_SECULO_COMPLETO["BR"];
+
+  // Calcula a década correspondente
+  let chaveDecada = "1980s";
+  if (anoInput < 1930) chaveDecada = "1920s";
+  else if (anoInput < 1940) chaveDecada = "1930s";
+  else if (anoInput < 1950) chaveDecada = "1940s";
+  else if (anoInput < 1960) chaveDecada = "1950s";
+  else if (anoInput < 1970) chaveDecada = "1960s";
+  else if (anoInput < 1980) chaveDecada = "1970s";
+  else if (anoInput < 1990) chaveDecada = "1980s";
+  else if (anoInput < 2000) chaveDecada = "1990s";
+  else if (anoInput < 2010) chaveDecada = "2000s";
+  else if (anoInput < 2020) chaveDecada = "2010s";
+  else chaveDecada = "2020s";
+
+  const dado = dadosPais[chaveDecada] || dadosPais["1980s"];
+
+  document.getElementById("res-era-titulo").textContent = `${dado.era_rotulo} (Ano Marcante: ${anoInput})`;
+  document.getElementById("res-musica").textContent = dado.musica;
+  document.getElementById("res-cantor").textContent = dado.cantor_alta;
+  document.getElementById("res-filme").textContent = dado.filme;
+  document.getElementById("res-desenho").textContent = dado.desenho;
+  document.getElementById("res-comercial").textContent = dado.comercial;
+  document.getElementById("res-campeao").textContent = dado.campeao;
+  document.getElementById("res-noticia").textContent = dado.noticia;
+  document.getElementById("res-tech").textContent = dado.tech_epoca;
+  document.getElementById("res-hoje").textContent = dado.salto_hoje;
+
+  resultCard.style.display = "block";
+  resultCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+  //]]>
+  </script>
+
+  <!-- SCRIPT GOOGLE TRANSLATE MULTILÍNGUE (80+ IDIOMAS) -->
+  <script type='text/javascript'>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es,fr,de,it,ja,ko,zh-CN,ar,ru,hi,pt',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit' type='text/javascript'/>
+</body>
+</html>

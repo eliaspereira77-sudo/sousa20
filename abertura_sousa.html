@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SOUSA 2.0 - Abertura</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #000; color: #fff; overflow: hidden; font-family: Arial, sans-serif; }
+
+.cena {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.cena.ativa { opacity: 1; }
+
+/* CENA 1: Ícone com brilho */
+#cena1 { background: radial-gradient(circle, #1a2d4a 0%, #000 100%); }
+.icone-container {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  animation: flutuar 3s ease-in-out infinite;
+}
+.icone-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 50px #d4af37, 0 0 100px rgba(212,175,55,0.5);
+  animation: brilhar 2s ease-in-out infinite;
+}
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0) rotateY(0deg); }
+  50% { transform: translateY(-20px) rotateY(10deg); }
+}
+@keyframes brilhar {
+  0%, 100% { box-shadow: 0 0 50px #d4af37; }
+  50% { box-shadow: 0 0 100px #ffd700, 0 0 150px #d4af37; }
+}
+
+/* CENAS DE TEXTO */
+.texto-epico {
+  font-size: 4em;
+  font-weight: bold;
+  color: #d4af37;
+  text-align: center;
+  text-shadow: 0 0 30px #d4af37, 0 0 60px #ffd700;
+  animation: aparecer 2s ease-out;
+  letter-spacing: 5px;
+}
+.texto-epico .sub {
+  display: block;
+  font-size: 0.4em;
+  color: #a0c4ff;
+  margin-top: 20px;
+  letter-spacing: 3px;
+  text-shadow: none;
+}
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* CENA DO AVATAR */
+.avatar-container {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: 5px solid #d4af37;
+  overflow: hidden;
+  box-shadow: 0 0 80px #d4af37;
+  animation: pulsar 2s ease-in-out infinite;
+}
+.avatar-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@keyframes pulsar {
+  0%, 100% { box-shadow: 0 0 80px #d4af37; }
+  50% { box-shadow: 0 0 120px #ffd700, 0 0 180px #d4af37; }
+}
+
+/* CENA DO PARABRISA */
+#cena7 { background: linear-gradient(to bottom, #0a1120, #1a2d4a); }
+.parabrisa {
+  width: 80%;
+  height: 60%;
+  border: 4px solid #d4af37;
+  border-radius: 40px 40px 0 0;
+  background: linear-gradient(to bottom, #050a14, #1a2d4a);
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 80px rgba(0,0,0,0.9);
+}
+.faixa {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 80px;
+  background: #ffd700;
+  box-shadow: 0 0 20px #ffd700;
+  animation: mover 1s linear infinite;
+}
+@keyframes mover {
+  from { top: -100px; }
+  to { top: 100%; }
+}
+
+/* PAINEL FINAL */
+#painel-final {
+  background: radial-gradient(circle at center, #1a2d4a, #050a14);
+  padding: 40px 20px;
+  overflow-y: auto;
+}
+.header-painel { text-align: center; margin-bottom: 40px; }
+.header-painel h1 { font-size: 3.5em; color: #d4af37; text-shadow: 0 0 30px #d4af37; }
+.header-painel p { color: #a0c4ff; font-size: 1.2em; margin-top: 10px; }
+
+.agentes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.agente-card {
+  background: linear-gradient(145deg, #112240, #0a1628);
+  border: 2px solid #d4af37;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.agente-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(212,175,55,0.4);
+  border-color: #ffd700;
+}
+.agente-icon { font-size: 3em; margin-bottom: 15px; }
+.agente-nome { font-size: 1.2em; font-weight: bold; color: #d4af37; margin-bottom: 8px; letter-spacing: 1px; }
+.agente-funcao { font-size: 0.9em; color: #8892b0; margin-bottom: 20px; }
+.agente-btn {
+  background: linear-gradient(135deg, #d4af37, #b8941f);
+  color: #000;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+.agente-btn:hover { background: linear-gradient(135deg, #ffd700, #d4af37); }
+
+.log-panel {
+  max-width: 1300px;
+  margin: 40px auto;
+  background: rgba(0,0,0,0.7);
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  padding: 20px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+.log-panel h3 { color: #d4af37; margin-bottom: 15px; font-size: 1.3em; }
+.log-entry {
+  padding: 10px;
+  margin: 8px 0;
+  background: rgba(212,175,55,0.08);
+  border-left: 4px solid #d4af37;
+  font-family: 'Courier New', monospace;
+  font-size: 0.95em;
+}
+</style>
+</head>
+<body>
+
+<!-- CENA 1: Ícone -->
+<div class="cena ativa" id="cena1">
+  <div class="icone-container">
+    <img src="icone_sousa.png" alt="SOUSA 2.0">
+  </div>
+</div>
+
+<!-- CENA 2: Texto -->
+<div class="cena" id="cena2">
+  <div class="texto-epico">O NÚCLEO ORQUESTRADOR<span class="sub">DESPERTA</span></div>
+</div>
+
+<!-- CENA 3: Avatar -->
+<div class="cena" id="cena3">
+  <div class="avatar-container">
+    <video id="video1" autoplay muted loop>
+      <source src="avatar_fundador.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="texto-epico" style="margin-top:40px; font-size:2.5em;">O FUNDADOR<span class="sub">RELATOR ELIAS</span></div>
+</div>
+
+<!-- CENA 4: Texto -->
+<div class="cena" id="cena4">
+  <div class="texto-epico">UM GIGANTE FOI FORJADO<span class="sub">PARA SERVIR</span></div>
+</div>
+
+<!-- CENA 5: Avatar -->
+<div class="cena" id="cena5">
+  <div class="avatar-container">
+    <video id="video2" autoplay muted loop>
+      <source src="avatar_fundador.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="texto-epico" style="margin-top:40px; font-size:2.5em;">SOB SEU COMANDO<span class="sub">HIERARQUIA ABSOLUTA</span></div>
+</div>
+
+<!-- CENA 6: Texto -->
+<div class="cena" id="cena6">
+  <div class="texto-epico">A JORNADA<span class="sub">COMEÇA AGORA</span></div>
+</div>
+
+<!-- CENA 7: Parabrisa -->
+<div class="cena" id="cena7">
+  <div class="parabrisa">
+    <div class="faixa" style="animation-delay:0s"></div>
+    <div class="faixa" style="animation-delay:0.25s"></div>
+    <div class="faixa" style="animation-delay:0.5s"></div>
+    <div class="faixa" style="animation-delay:0.75s"></div>
+  </div>
+  <div class="texto-epico" style="margin-top:30px; font-size:2em;">SOUSA 2.0 EM MOVIMENTO</div>
+</div>
+
+<!-- CENA 8: Painel -->
+<div class="cena" id="painel-final">
+  <div class="header-painel">
+    <h1>⚜ SOUSA 2.0 ⚜</h1>
+    <p>Painel de Comando do Fundador</p>
+  </div>
+  <div class="agentes-grid">
+    <div class="agente-card" onclick="logAgente('ESTRATEGISTA')">
+      <div class="agente-icon">🎯</div>
+      <div class="agente-nome">ESTRATEGISTA</div>
+      <div class="agente-funcao">Planejamento e Oportunidades</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('PRODUTOR')">
+      <div class="agente-icon">🎬</div>
+      <div class="agente-nome">PRODUTOR</div>
+      <div class="agente-funcao">Conteúdo e Copies Magnéticas</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('FINANCEIRO')">
+      <div class="agente-icon">💰</div>
+      <div class="agente-nome">FINANCEIRO</div>
+      <div class="agente-funcao">Gestão, ROI e Fluxo de Caixa</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('JURIDICO')">
+      <div class="agente-icon">⚖️</div>
+      <div class="agente-nome">JURÍDICO</div>
+      <div class="agente-funcao">Proteção e Conformidade</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('AFILIADOSPRO')">
+      <div class="agente-icon"></div>
+      <div class="agente-nome">AFILIADOSPRO</div>
+      <div class="agente-funcao">Marketing de Afiliados</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('ADS')">
+      <div class="agente-icon"></div>
+      <div class="agente-nome">ADS</div>
+      <div class="agente-funcao">Tráfego Pago e Otimização</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('MENTOR')">
+      <div class="agente-icon"></div>
+      <div class="agente-nome">MENTOR</div>
+      <div class="agente-funcao">Legado e Propósito</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+    <div class="agente-card" onclick="logAgente('SABER')">
+      <div class="agente-icon">📚</div>
+      <div class="agente-nome">SABER & CONHECIMENTO</div>
+      <div class="agente-funcao">Pesquisa e Estudos</div>
+      <button class="agente-btn">⚡ ACIONAR</button>
+    </div>
+  </div>
+  <div class="log-panel">
+    <h3> LOG DE COMANDOS</h3>
+    <div id="log-content">
+      <div class="log-entry">[SISTEMA] SOUSA 2.0 inicializado. Aguardando ordens do Fundador.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+var cenas = ['cena1','cena2','cena3','cena4','cena5','cena6','cena7','painel-final'];
+var tempos = [3000, 2500, 3500, 2500, 3500, 2500, 3500, 0];
+var idx = 0;
+
+function proximaCena() {
+  document.getElementById(cenas[idx]).classList.remove('ativa');
+  idx++;
+  if (idx < cenas.length) {
+    document.getElementById(cenas[idx]).classList.add('ativa');
+    if (tempos[idx] > 0) {
+      setTimeout(proximaCena, tempos[idx]);
+    }
+  }
+}
+
+setTimeout(proximaCena, tempos[0]);
+
+function logAgente(agente) {
+  var log = document.getElementById('log-content');
+  var hora = new Date().toLocaleTimeString('pt-BR');
+  var entry = document.createElement('div');
+  entry.className = 'log-entry';
+  entry.innerHTML = '[' + hora + '] <b>SOUSA IA → ' + agente + ':</b> Tarefa acionada pelo Fundador.';
+  log.insertBefore(entry, log.firstChild);
+}
+
+// === CHAT DO SOUSA IA ===
+function enviarOrdem() {
+  var input = document.getElementById('chat-input');
+  var msg = input.value.trim();
+  if (!msg) return;
+  
+  var chatBox = document.getElementById('chat-box');
+  var hora = new Date().toLocaleTimeString('pt-BR');
+  
+  // Mensagem do Fundador
+  var msgFundador = document.createElement('div');
+  msgFundador.className = 'log-entry';
+  msgFundador.style.borderLeftColor = '#00aaff';
+  msgFundador.style.background = 'rgba(0,170,255,0.1)';
+  msgFundador.innerHTML = '[' + hora + '] <b style="color:#00aaff;">FUNDADOR:</b> ' + msg;
+  chatBox.appendChild(msgFundador);
+  
+  input.value = '';
+  chatBox.scrollTop = chatBox.scrollHeight;
+  
+  // Resposta do SOUSA IA (simulada - depois conecta ao backend)
+  setTimeout(function() {
+    var resposta = processarOrdem(msg);
+    var msgIA = document.createElement('div');
+    msgIA.className = 'log-entry';
+    msgIA.style.borderLeftColor = '#ffd700';
+    msgIA.style.background = 'rgba(255,215,0,0.1)';
+    msgIA.innerHTML = '[' + hora + '] <b style="color:#ffd700;">SOUSA IA:</b> ' + resposta;
+    chatBox.appendChild(msgIA);
+    chatBox.scrollTop = chatBox.scrollHeight;
+  }, 800);
+}
+
+function processarOrdem(msg) {
+  var m = msg.toUpperCase();
+  
+  // Detecta agentes
+  if (m.indexOf('ESTRATEGISTA') >= 0) {
+    logAgente('ESTRATEGISTA');
+    return 'Ordem recebida. Acionando o agente <b>ESTRATEGISTA</b> para planejamento e análise de oportunidades. ⚡';
+  }
+  if (m.indexOf('PRODUTOR') >= 0 || m.indexOf('COPY') >= 0 || m.indexOf('ROTEIRO') >= 0) {
+    logAgente('PRODUTOR');
+    return 'Entendido. Acionando o agente <b>PRODUTOR</b> para gerar conteúdo de alta conversão. 🎬';
+  }
+  if (m.indexOf('FINANCEIRO') >= 0 || m.indexOf('ROI') >= 0 || m.indexOf('RECEITA') >= 0) {
+    logAgente('FINANCEIRO');
+    return 'Anotado. Acionando o agente <b>FINANCEIRO</b> para análise financeira. 💰';
+  }
+  if (m.indexOf('JURIDICO') >= 0 || m.indexOf('JURÍDICO') >= 0 || m.indexOf('CONTRATO') >= 0) {
+    logAgente('JURIDICO');
+    return 'Ciente. Acionando o agente <b>JURÍDICO</b> para proteção e conformidade. ⚖️';
+  }
+  if (m.indexOf('AFILIADO') >= 0 || m.indexOf('MARKETING') >= 0) {
+    logAgente('AFILIADOSPRO');
+    return 'Recebido. Acionando o agente <b>AFILIADOSPRO</b> para estratégias de afiliados. ';
+  }
+  if (m.indexOf('ADS') >= 0 || m.indexOf('TRÁFEGO') >= 0 || m.indexOf('TRAFEGO') >= 0) {
+    logAgente('ADS');
+    return 'Confirmado. Acionando o agente <b>ADS</b> para otimização de tráfego pago. 📊';
+  }
+  if (m.indexOf('MENTOR') >= 0 || m.indexOf('LEGADO') >= 0 || m.indexOf('PROPÓSITO') >= 0) {
+    logAgente('MENTOR');
+    return 'Compreendido. Acionando o agente <b>MENTOR</b> para reflexão estratégica. 👑';
+  }
+  if (m.indexOf('SABER') >= 0 || m.indexOf('CONHECIMENTO') >= 0 || m.indexOf('ESTUDO') >= 0) {
+    logAgente('SABER');
+    return 'Perfeito. Acionando o agente <b>SABER & CONHECIMENTO</b> para pesquisa. 📚';
+  }
+  if (m.indexOf('STATUS') >= 0 || m.indexOf('SITUAÇÃO') >= 0) {
+    return 'Fundador, todos os 8 agentes estão operacionais. Gateway FreeLLMAPI conectado na porta 31415. Sistema em modo de espera para suas ordens. ✅';
+  }
+  if (m.indexOf('OLÁ') >= 0 || m.indexOf('OI') >= 0 || m.indexOf('BOM DIA') >= 0) {
+    return 'Olá, Fundador. SOUSA IA online. Como posso servir ao ecossistema hoje? ⚜';
+  }
+  
+  return 'Ordem registrada, Fundador. Processando sua solicitação: "' + msg + '". Em breve conectarei esta resposta ao backend Python para execução real. ';
+}
+</script>
+
+</body>
+</html>

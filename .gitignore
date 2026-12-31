@@ -3,3 +3,27 @@ __pycache__/
 *.pyc
 .env
 
+*.zip
+*.mp4
+*.wav
+*.onnx
+*.bak
+*.travado
+SOUSA_COFRE_CHAVES.json
+auth_info_baileys/
+node_modules/
+*.db
+*.log
+
+_QUARENTENA_DESKTOP/
+# === SOUSA 2.0 - Protecao SSOT e Seguranca ===
+.env.*
+*.pem
+*.key
+*token*
+*credentials*
+dist/
+token_drive_sync.json
+token_youtube.json
+client_secret_699407887664-dv3g05vl5n0a7d3imf8op4kq45vjbvde.apps.googleusercontent.com.json
+04_MANIFESTOS_E_CONFIGS/client_secret_699407887664-dv3g05vl5n0a7d3imf8op4kq45vjbvde.apps.googleusercontent.com.json

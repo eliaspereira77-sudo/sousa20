@@ -1,0 +1,104 @@
+{
+  "sistemaLocal": "SOUSA 2.0 PRODUCAO",
+  "pastaDrive": "SOUSA ITINGA V2",
+  "projetoCloud": "sousa-itinga-v2",
+  "dataHoraSincronizacao": "2026-09-30T16:57:38.393Z",
+  "totalOrdens": 6,
+  "ordensProducao": [
+    {
+      "id": "op-001",
+      "codigo": "OP-2026-001",
+      "produto": "Viga Estrutural Perfil I 150mm x 12m",
+      "cliente": "Construtora Itinga Prime",
+      "quantidade": 45,
+      "unidade": "peças",
+      "status": "corte",
+      "prioridade": "alta",
+      "dataCriacao": "2026-09-25",
+      "previsaoEntrega": "2026-10-05",
+      "responsavel": "Carlos Mendonça",
+      "setor": "Corte e Conformação",
+      "observacoes": "Aço ASTM A36 certificado. Ficha técnica arquivada no Drive.",
+      "documentosDrive": [
+        {
+          "id": "doc-01",
+          "nome": "Ficha_Corte_OP-2026-001.pdf",
+          "link": "https://drive.google.com"
+        }
+      ]
+    },
+    {
+      "id": "op-002",
+      "codigo": "OP-2026-002",
+      "produto": "Flange de Acoplamento 8 pol ANSI 150",
+      "cliente": "PetroMetal S.A.",
+      "quantidade": 120,
+      "unidade": "unidades",
+      "status": "usinagem",
+      "prioridade": "urgente",
+      "dataCriacao": "2026-09-26",
+      "previsaoEntrega": "2026-10-02",
+      "responsavel": "Marcos Silva",
+      "setor": "Torno CNC & Usinagem",
+      "observacoes": "Tolerância dimensional H7. Inspeção 100% de rugosidade."
+    },
+    {
+      "id": "op-003",
+      "codigo": "OP-2026-003",
+      "produto": "Chapa Perfurada Inox 304 3mm",
+      "cliente": "Indústrias Sousa Alimentos",
+      "quantidade": 80,
+      "unidade": "m²",
+      "status": "montagem",
+      "prioridade": "normal",
+      "dataCriacao": "2026-09-27",
+      "previsaoEntrega": "2026-10-10",
+      "responsavel": "Renata Albuquerque",
+      "setor": "Puncionamento & Dobra"
+    },
+    {
+      "id": "op-004",
+      "codigo": "OP-2026-004",
+      "produto": "Suporte Articulado para Tubulação 4\"",
+      "cliente": "Mineração Vale Verde",
+      "quantidade": 250,
+      "unidade": "conjuntos",
+      "status": "acabamento",
+      "prioridade": "normal",
+      "dataCriacao": "2026-09-20",
+      "previsaoEntrega": "2026-09-30",
+      "responsavel": "Antônio Ferreira",
+      "setor": "Galvanização e Pintura",
+      "observacoes": "Pintura epóxi 150 micras conforme norma N-1200."
+    },
+    {
+      "id": "op-005",
+      "codigo": "OP-2026-005",
+      "produto": "Eixo Transmissor Retificado Ø60mm",
+      "cliente": "Mecânica Nordeste",
+      "quantidade": 15,
+      "unidade": "peças",
+      "status": "inspecao",
+      "prioridade": "alta",
+      "dataCriacao": "2026-09-22",
+      "previsaoEntrega": "2026-10-01",
+      "responsavel": "Juliana Vieira",
+      "setor": "CQ / Metrologia",
+      "observacoes": "Aguardando laudo de ultrassom."
+    },
+    {
+      "id": "op-006",
+      "codigo": "OP-2026-006",
+      "produto": "Gradil Eletrofundido Tipo Serralheiro",
+      "cliente": "Prefeitura de Itinga",
+      "quantidade": 60,
+      "unidade": "painéis",
+      "status": "planejada",
+      "prioridade": "baixa",
+      "dataCriacao": "2026-09-28",
+      "previsaoEntrega": "2026-10-15",
+      "responsavel": "Carlos Mendonça",
+      "setor": "Serralheria Industrial"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+file 'imagens/cena_01.jpg'
+duration 4.5
+file 'imagens/cena_02.jpg'
+duration 4.5
+file 'imagens/cena_03.jpg'
+duration 4.5
+file 'imagens/cena_04.jpg'
+duration 4.5
+file 'imagens/cena_04.jpg'

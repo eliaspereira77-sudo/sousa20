@@ -1,0 +1,26 @@
+﻿{
+    "projetos_otimizados":  [
+                                "SOUSA_2.0",
+                                "SOUSA_20_CRONOS",
+                                "SOUSA_SPHERE"
+                            ],
+    "espelhamento":  [
+                         "Android_Cabine",
+                         "Desktop_IP1D828",
+                         "Cloud_Oracle_Drive"
+                     ],
+    "padrao_audiovisual":  {
+                               "identidade_visual":  [
+                                                         "#0A1642",
+                                                         "#FFD700",
+                                                         "#FFFFFF"
+                                                     ],
+                               "audio":  "Opus/AAC -14 LUFS (timbre limpo Studio Pro)",
+                               "imagem":  "WebP/AVIF (nitidez maxima sem peso)",
+                               "video":  "H.264/HEVC otimizado"
+                           },
+    "polling_ativo":  false,
+    "atualizado_em":  "2026-11-29T06:37:01Z",
+    "modo_operacao":  "EVENT_DRIVEN_LAZY_LOAD",
+    "perfil_hardware":  "Realme_Note_50_4GB_RAM_Cabine_Comando"
+}

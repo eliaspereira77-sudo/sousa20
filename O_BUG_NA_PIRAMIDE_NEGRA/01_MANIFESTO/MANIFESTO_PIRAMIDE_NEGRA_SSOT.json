@@ -1,0 +1,113 @@
+﻿{
+    "manifesto_producao":  {
+                               "titulo":  "O Bug na Piramide Negra",
+                               "projeto":  "Elias, o Viajante do Metaverso",
+                               "fundador":  "Elias Pereira de Sousa",
+                               "duracao_total_seg":  50,
+                               "formato":  "9:16",
+                               "resolucao":  "1080x1920",
+                               "fps":  60,
+                               "regra_operacional":  "0800",
+                               "status_assets_visuais":  "AGUARDANDO_IMAGENS (5 pendentes)",
+                               "integridade_frames_sha256":  {
+                                                                 "ELIAS O VIAJANTE DO METAVERSO.jpg":  "PENDENTE_DOWNLOAD",
+                                                                 "cena_01.jpg":  "PENDENTE_DOWNLOAD",
+                                                                 "cena_02.jpg":  "PENDENTE_DOWNLOAD",
+                                                                 "cena_03.jpg":  "PENDENTE_DOWNLOAD",
+                                                                 "cena_04.jpg":  "PENDENTE_DOWNLOAD"
+                                                             },
+                               "estilo_visual":  {
+                                                     "handle":  "@hibrido_metaverso_anos_80",
+                                                     "collection_id":  "18485fb9-df59-48e1-ba82-bda3f03cf62e",
+                                                     "diretriz_mestra":  "Protagonista principal 100% fotorrealista inserido em cenarios e antagonistas desenhados fielmente no traco tradicional de animacao em celula (cel-shaded) dos anos 80.",
+                                                     "ancora_identidade":  "ELIAS O VIAJANTE DO METAVERSO.jpg",
+                                                     "voz_mestre_elias":  "voz_mestre_elias.wav",
+                                                     "paleta_cores":  {
+                                                                          "energia_mistica":  "#E74C3C",
+                                                                          "portal_azul":  "#5DADE2",
+                                                                          "sombra_piramide":  "#2C3E50",
+                                                                          "marca_sousa_azul":  "#0A1642",
+                                                                          "marca_sousa_ouro":  "#FFD700"
+                                                                      }
+                                                 }
+                           },
+    "roteamento_agentes":  {
+                               "direcao_montagem":  [
+                                                        "AGENTE_PRODUTOR",
+                                                        "OPENMONTAGE_ENGINE",
+                                                        "SOUSA_VIDEO_DIRECTOR",
+                                                        "HYPERFRAMES"
+                                                    ],
+                               "distribuicao":  [
+                                                    "AGENTTUBE_PIPELINE",
+                                                    "ROBO_SOUSAILEON"
+                                                ],
+                               "blindagem":  "SOUSA_GUARDIAN (Fair Use / Obra Derivada Transformativa - Parodia e Crossover)"
+                           },
+    "cenas":  [
+                  {
+                      "cena_id":  1,
+                      "titulo":  "A Invasao Dimensional",
+                      "tempo":  "00:00 - 00:12",
+                      "duracao_seg":  12,
+                      "imagem_base":  "cena_01.jpg",
+                      "camera_vfx":  "Push-in suave; portal azul (#5DADE2) girando com glitch digital; caldeirao verde borbulhando.",
+                      "sfx":  [
+                                  "glitch_digital.wav",
+                                  "portal_abertura.wav",
+                                  "eco_caverna.wav"
+                              ],
+                      "personagem":  "ELIAS",
+                      "direcao_voz":  "Tom jovem, sarcastico e acelerado",
+                      "fala":  "Droga de GPS dimensional... Eu pedi \u0027Copacabana 1985\u0027, nao o cafofo mofado do Mumm-Ra!"
+                  },
+                  {
+                      "cena_id":  2,
+                      "titulo":  "O Confronto Classico",
+                      "tempo":  "00:12 - 00:26",
+                      "duracao_seg":  14,
+                      "imagem_base":  "cena_02.jpg",
+                      "camera_vfx":  "Corte seco com leve camera shake; estatuas dos Antigos Espiritos do Mal brilhando em vermelho; Mumm-Ra decadente apontando dedo esqueletico.",
+                      "sfx":  [
+                                  "trovao_distante.wav",
+                                  "estalo_mistico.wav",
+                                  "trilha_tensa_anos80.wav"
+                              ],
+                      "personagem":  "MUMM-RA",
+                      "direcao_voz":  "Voz grave, cavernosa e teatral (pitch -4 semitons + reverb de templo)",
+                      "fala":  "Quem ousa invadir o santuario de Mumm-Ra?! Os Antigos Espiritos do Mal vao consumir sua alma, forasteiro!"
+                  },
+                  {
+                      "cena_id":  3,
+                      "titulo":  "A Quebra de Expectativa",
+                      "tempo":  "00:26 - 00:40",
+                      "duracao_seg":  14,
+                      "imagem_base":  "cena_03.jpg",
+                      "camera_vfx":  "Close-up no rosto ironico de Elias segurando tablet; grade holografica ciano (#5DADE2) projetada sobre Mumm-Ra perplexo.",
+                      "sfx":  [
+                                  "bipe_scanner.wav",
+                                  "obturador_camera.wav",
+                                  "synthpop_leve.wav"
+                              ],
+                      "personagem":  "ELIAS",
+                      "direcao_voz":  "Tom ironico, casual e descontrado",
+                      "fala":  "Calma ai, tiozao das ataduras. Pelo meu scanner, voce ta precisando mesmo e de um hidratante e de atualizar esse sistema operacional."
+                  },
+                  {
+                      "cena_id":  4,
+                      "titulo":  "Defesa com o Dedo Indicador e Fuga",
+                      "tempo":  "00:40 - 00:50",
+                      "duracao_seg":  10,
+                      "imagem_base":  "cena_04.jpg",
+                      "camera_vfx":  "Sala do trono fiel ao desenho original; Mumm-Ra dispara raios vermelhos (#E74C3C) em linha reta; Elias realista bloqueia e dissolve com a ponta do dedo indicador; portal azul (#5DADE2) atras.",
+                      "sfx":  [
+                                  "raios_misticos_continuos.wav",
+                                  "dissipacao_energia.wav",
+                                  "synthwave_encerramento.wav"
+                              ],
+                      "personagem":  "ELIAS",
+                      "direcao_voz":  "Tom confiante, divertido e energetico",
+                      "fala":  "Fui! Deixa o like antes que a piramide caia!"
+                  }
+              ]
+}

@@ -1,0 +1,9 @@
+file 'C:/Users/Dionisio Lima/OneDrive/Área de Trabalho/SOUSA_2.0_PRODUCAO/producao_sousa/imagens/cena_01.jpg'
+duration 12.67
+file 'C:/Users/Dionisio Lima/OneDrive/Área de Trabalho/SOUSA_2.0_PRODUCAO/producao_sousa/imagens/cena_02.jpg'
+duration 12.67
+file 'C:/Users/Dionisio Lima/OneDrive/Área de Trabalho/SOUSA_2.0_PRODUCAO/producao_sousa/imagens/cena_02.jpg'
+duration 12.67
+file 'C:/Users/Dionisio Lima/OneDrive/Área de Trabalho/SOUSA_2.0_PRODUCAO/producao_sousa/imagens/cena_02.jpg'
+duration 12.67
+file 'C:/Users/Dionisio Lima/OneDrive/Área de Trabalho/SOUSA_2.0_PRODUCAO/producao_sousa/imagens/cena_02.jpg'

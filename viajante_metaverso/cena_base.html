@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Viajante do Metaverso — 9:16</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <style>
+    :root { --azul: #0A1642; --dourado: #FFD700; --branco: #FFFFFF; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { width: 1080px; height: 1920px; overflow: hidden; background: var(--azul); color: var(--branco); font-family: 'Segoe UI', sans-serif; position: relative; }
+    #bg-wrapper { position: absolute; inset: 0; z-index: 1; }
+    #bg-img { width: 100%; height: 100%; object-fit: cover; opacity: 0.72; }
+    #fx-layer { position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0; }
+    .overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,22,66,0.78) 0%, rgba(10,22,66,0.15) 35%, rgba(10,22,66,0.25) 62%, rgba(10,22,66,0.94) 100%); z-index: 3; }
+    .palco { position: relative; z-index: 4; width: 100%; height: 100%; padding: 130px 68px 220px 68px; display: flex; flex-direction: column; justify-content: space-between; }
+    .badge-topo { display: inline-flex; gap: 10px; align-self: flex-start; padding: 12px 26px; border: 2px solid var(--dourado); border-radius: 999px; background: rgba(10,22,66,0.85); font-size: 26px; font-weight: 700; color: var(--dourado); opacity: 0; }
+    .bloco-inferior { display: flex; flex-direction: column; gap: 24px; }
+    #titulo-tela { font-size: 62px; font-weight: 800; line-height: 1.08; opacity: 0; }
+    #linha-dourada { width: 0; height: 7px; background: var(--dourado); border-radius: 4px; }
+    #narracao-box { font-size: 36px; line-height: 1.38; border-left: 7px solid var(--dourado); padding: 18px 24px; background: rgba(10,22,66,0.72); opacity: 0; }
+    .rodape-progresso { width: 100%; height: 10px; background: rgba(255,255,255,0.22); border-radius: 999px; overflow: hidden; margin-top: 12px; }
+    #barra-tempo { width: 0%; height: 100%; background: linear-gradient(90deg, #FFD700, #FFFFFF); }
+  </style>
+</head>
+<body>
+  <div id="bg-wrapper"><img id="bg-img" src="" /></div>
+  <div id="fx-layer"></div>
+  <div class="overlay"></div>
+  <main class="palco">
+    <div class="badge-topo" id="badge"><span>SOUSA 2.0</span> • <span id="meta-cena">CENA 001</span></div>
+    <section class="bloco-inferior">
+      <h1 id="titulo-tela"></h1>
+      <div id="linha-dourada"></div>
+      <p id="narracao-box"></p>
+      <div class="rodape-progresso"><div id="barra-tempo"></div></div>
+    </section>
+  </main>
+  <script>
+    async function carregarCena() {
+      const cenaId = new URLSearchParams(window.location.search).get("cena") || "cena_001";
+      const res = await fetch("./timeline.json");
+      const dados = await res.json();
+      const cena = dados.cenas.find(c => c.id === cenaId) || dados.cenas[0];
+      document.getElementById("meta-cena").textContent = cena.id.replace("_", " ").toUpperCase();
+      document.getElementById("titulo-tela").textContent = cena.titulo_tela;
+      document.getElementById("narracao-box").textContent = cena.narracao;
+      document.getElementById("bg-img").src = cena.fundo_visual || "";
+      const fx = document.getElementById("fx-layer");
+      if (cena.efeito_fx === "raio") fx.style.background = "radial-gradient(circle at 50% 42%, rgba(255,42,42,0.55) 0%, rgba(10,22,66,0) 65%)";
+      else if (cena.efeito_fx === "portal") fx.style.background = "radial-gradient(circle at 50% 38%, rgba(255,215,0,0.45) 0%, rgba(10,22,66,0) 60%)";
+      else fx.style.background = "linear-gradient(180deg, rgba(255,215,0,0) 0%, rgba(255,215,0,0.35) 50%, rgba(255,215,0,0) 100%)";
+      const dur = Math.max(4, Number(cena.duracao_seg) || 12);
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#badge", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4 }, 0)
+        .fromTo("#titulo-tela", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, 0.15)
+        .to("#linha-dourada", { width: "220px", duration: 0.5 }, 0.35)
+        .fromTo("#narracao-box", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, 0.45)
+        .fromTo("#bg-img", { scale: 1.0 }, { scale: 1.12, duration: dur, ease: "none" }, 0)
+        .to("#fx-layer", { opacity: 0.85, duration: 0.8, yoyo: true, repeat: Math.max(1, Math.floor(dur / 1.6)) }, 0.5)
+        .to("#barra-tempo", { width: "100%", duration: dur, ease: "none" }, 0)
+        .to(["#badge", "#titulo-tela", "#linha-dourada", "#narracao-box"], { opacity: 0, y: -12, duration: 0.5 }, Math.max(dur - 0.7, 1.5));
+      window.seekFrame = (s) => tl.time(Math.min(Math.max(s, 0), dur));
+      if (!new URLSearchParams(window.location.search).has("render")) tl.play();
+    }
+    carregarCena();
+  </script>
+</body>
+</html>

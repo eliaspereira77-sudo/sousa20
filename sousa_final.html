@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SOUSA 2.0</title>
+<style>
+:root { --gold: #d4af37; --gold-hover: #f1c40f; --bg-dark: #09090b; --bg-sidebar: #111114; --bg-input: #1c1c21; --text-main: #ececf1; --text-muted: #8e8ea0; --user-msg: #212127; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { background: #000; color: #fff; overflow: hidden; }
+
+/* ABERTURA ORIGINAL */
+.cena { position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; opacity: 0; transition: opacity 1s ease; z-index: 100; }
+.cena.ativa { opacity: 1; }
+#c1 { background: radial-gradient(circle, #1a2d4a 0%, #000 100%); }
+.icone-container { width: 300px; height: 300px; animation: flutuar 3s ease-in-out infinite; }
+.icone-container img { width: 100%; height: 100%; border-radius: 20px; box-shadow: 0 0 50px var(--gold); animation: brilhar 2s ease-in-out infinite; }
+@keyframes flutuar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+@keyframes brilhar { 0%, 100% { box-shadow: 0 0 50px var(--gold); } 50% { box-shadow: 0 0 100px #ffd700; } }
+.texto-epico { font-size: 4em; font-weight: bold; color: var(--gold); text-align: center; text-shadow: 0 0 30px var(--gold); animation: aparecer 2s ease-out; }
+.texto-epico .sub { display: block; font-size: 0.4em; color: #a0c4ff; margin-top: 20px; text-shadow: none; }
+@keyframes aparecer { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+.avatar-container { width: 350px; height: 350px; border-radius: 50%; border: 5px solid var(--gold); overflow: hidden; box-shadow: 0 0 80px var(--gold); animation: pulsar 2s ease-in-out infinite; }
+.avatar-container video { width: 100%; height: 100%; object-fit: cover; }
+@keyframes pulsar { 0%, 100% { box-shadow: 0 0 80px var(--gold); } 50% { box-shadow: 0 0 120px #ffd700; } }
+#c7 { background: linear-gradient(to bottom, #0a1120, #1a2d4a); }
+.parabrisa { width: 80%; height: 60%; border: 4px solid var(--gold); border-radius: 40px 40px 0 0; background: #050a14; position: relative; overflow: hidden; }
+.faixa { position: absolute; left: 50%; transform: translateX(-50%); width: 12px; height: 80px; background: #ffd700; animation: mover 1s linear infinite; }
+@keyframes mover { from { top: -100px; } to { top: 100%; } }
+
+/* INTERFACE PROFISSIONAL */
+#main-interface { display: none; height: 100vh; background: var(--bg-dark); }
+.sidebar { width: 260px; background: var(--bg-sidebar); border-right: 1px solid #2a2a35; display: flex; flex-direction: column; padding: 20px; }
+.logo { font-size: 1.4em; font-weight: bold; color: var(--gold); margin-bottom: 30px; }
+.logo span { font-size: 0.5em; color: var(--text-muted); font-weight: normal; }
+.section-title { font-size: 0.75em; text-transform: uppercase; color: var(--text-muted); margin: 20px 0 10px; letter-spacing: 1px; }
+.agent-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; }
+.agent-item { padding: 10px; border-radius: 8px; cursor: pointer; color: var(--text-muted); font-size: 0.9em; display: flex; align-items: center; gap: 10px; transition: 0.2s; }
+.agent-item:hover { background: #2a2a35; color: var(--text-main); }
+.status-box { margin-top: auto; padding: 15px; background: rgba(212, 175, 55, 0.05); border-radius: 10px; border: 1px solid rgba(212, 175, 55, 0.2); }
+.status-box h4 { color: var(--gold); font-size: 0.8em; margin-bottom: 5px; }
+.status-box p { font-size: 0.75em; color: var(--text-muted); }
+.main-chat { flex: 1; display: flex; flex-direction: column; }
+.chat-area { flex: 1; overflow-y: auto; padding: 40px 15%; display: flex; flex-direction: column; gap: 24px; }
+.message { display: flex; gap: 16px; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.message.user { flex-direction: row-reverse; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.9em; flex-shrink: 0; font-weight: bold; }
+.avatar.ai { background: var(--gold); color: #000; }
+.avatar.user { background: #565869; color: #fff; }
+.bubble { padding: 14px 18px; border-radius: 18px; max-width: 85%; line-height: 1.6; font-size: 0.95em; }
+.message.ai .bubble { background: transparent; border: 1px solid #2a2a35; border-top-left-radius: 4px; }
+.message.user .bubble { background: var(--user-msg); border-top-right-radius: 4px; }
+.typing { display: flex; gap: 4px; padding: 14px 18px; align-items: center; }
+.typing span { width: 6px; height: 6px; background: var(--text-muted); border-radius: 50%; animation: bounce 1.4s infinite ease-in-out both; }
+.typing span:nth-child(1) { animation-delay: -0.32s; }
+.typing span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1); } }
+.input-container { padding: 20px 15%; background: linear-gradient(to top, var(--bg-dark) 80%, transparent); }
+.input-box { background: var(--bg-input); border: 1px solid #2a2a35; border-radius: 24px; padding: 12px 16px; display: flex; align-items: center; gap: 10px; }
+.input-box:focus-within { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+.input-box input { flex: 1; background: transparent; border: none; color: var(--text-main); font-size: 1em; outline: none; padding: 4px; }
+.send-btn { background: var(--gold); color: #000; border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1.2em; }
+.send-btn:hover { background: var(--gold-hover); transform: scale(1.05); }
+</style>
+</head>
+<body>
+
+<!-- TELA 1: ABERTURA ORIGINAL -->
+<div class="cena ativa" id="c1"><div class="icone-container"><img src="icone_sousa.png"></div></div>
+<div class="cena" id="c2"><div class="texto-epico">SOUSA IA<span class="sub">DESPERTA</span></div></div>
+<div class="cena" id="c3"><div class="avatar-container"><video autoplay muted loop><source src="avatar_fundador.mp4" type="video/mp4"></video></div><div class="texto-epico" style="margin-top:40px; font-size:2.5em;">O FUNDADOR<span class="sub">RELATOR ELIAS</span></div></div>
+<div class="cena" id="c4"><div class="texto-epico">UM GIGANTE FOI FORJADO<span class="sub">PARA SERVIR</span></div></div>
+<div class="cena" id="c5"><div class="avatar-container"><video autoplay muted loop><source src="avatar_fundador.mp4" type="video/mp4"></video></div><div class="texto-epico" style="margin-top:40px; font-size:2.5em;">SOB SEU COMANDO<span class="sub">HIERARQUIA ABSOLUTA</span></div></div>
+<div class="cena" id="c6"><div class="texto-epico">A JORNADA<span class="sub">COMEÇA AGORA</span></div></div>
+<div class="cena" id="c7"><div class="parabrisa"><div class="faixa" style="animation-delay:0s"></div><div class="faixa" style="animation-delay:0.25s"></div><div class="faixa" style="animation-delay:0.5s"></div></div><div class="texto-epico" style="margin-top:30px; font-size:2em;">SOUSA 2.0 EM MOVIMENTO</div></div>
+
+<!-- TELA 2: INTERFACE PROFISSIONAL -->
+<div id="main-interface">
+    <div class="sidebar">
+        <div class="logo">⚜ SOUSA 2.0 <span>PRO</span></div>
+        <div class="section-title">Agentes Operacionais</div>
+        <div class="agent-list">
+            <div class="agent-item" onclick="sendQuick('Acione o Estrategista')">🎯 Estrategista</div>
+            <div class="agent-item" onclick="sendQuick('Acione o Produtor')"> Produtor</div>
+            <div class="agent-item" onclick="sendQuick('Acione o Financeiro')">💰 Financeiro</div>
+            <div class="agent-item" onclick="sendQuick('Acione o Jurídico')">⚖️ Jurídico</div>
+            <div class="agent-item" onclick="sendQuick('Acione o AfiliadosPro')">🤝 AfiliadosPro</div>
+            <div class="agent-item" onclick="sendQuick('Acione o ADS Acadêmico')">💻 ADS Acadêmico</div>
+            <div class="agent-item" onclick="sendQuick('Acione o Mentor')"> Mentor</div>
+            <div class="agent-item" onclick="sendQuick('Acione o Saber e Conhecimento')">📚 Saber & Conhecimento</div>
+            <div class="agent-item" onclick="sendQuick('Acione o Estúdio Android')"> Estúdio Android</div>
+        </div>
+        <div class="status-box">
+            <h4>PRINCÍPIO USB</h4>
+            <p>100% Portátil, Migrável e Sincronizado.</p>
+        </div>
+    </div>
+    <div class="main-chat">
+        <div class="chat-area" id="chat-area">
+            <div class="message ai">
+                <div class="avatar ai">⚜</div>
+                <div class="bubble">Olá, Elias. Sistemas calibrados e interface atualizada. Estou pronto para receber seus briefings e diretrizes. Como vamos avançar hoje?</div>
+            </div>
+        </div>
+        <div class="input-container">
+            <div class="input-box">
+                <input type="text" id="user-input" placeholder="Envie uma mensagem ou briefing ao SOUSA IA..." onkeypress="if(event.key==='Enter') sendMessage()">
+                <button class="send-btn" onclick="sendMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+const cenas = ['c1','c2','c3','c4','c5','c6','c7'];
+const tempos = [3000, 2500, 3500, 2500, 3500, 2500, 3500];
+let idx = 0;
+function nextScene() {
+    document.getElementById(cenas[idx]).classList.remove('ativa');
+    idx++;
+    if (idx < cenas.length) {
+        document.getElementById(cenas[idx]).classList.add('ativa');
+        setTimeout(nextScene, tempos[idx]);
+    } else {
+        document.getElementById('main-interface').style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    }
+}
+setTimeout(nextScene, tempos[0]);
+
+const chatArea = document.getElementById('chat-area');
+const userInput = document.getElementById('user-input');
+function sendQuick(text) { userInput.value = text; sendMessage(); }
+function sendMessage() {
+    const text = userInput.value.trim();
+    if (!text) return;
+    addMessage(text, 'user');
+    userInput.value = '';
+    const typingId = showTyping();
+    setTimeout(() => {
+        removeTyping(typingId);
+        addMessage(processCommand(text), 'ai');
+    }, 1000 + Math.random() * 1000);
+}
+function addMessage(text, sender) {
+    const msgDiv = document.createElement('div');
+    msgDiv.className = 'message ' + sender;
+    const avatar = sender === 'ai' ? '⚜' : 'EU';
+    msgDiv.innerHTML = '<div class="avatar ' + sender + '">' + avatar + '</div><div class="bubble">' + text + '</div>';
+    chatArea.appendChild(msgDiv);
+    chatArea.scrollTop = chatArea.scrollHeight;
+}
+function showTyping() {
+    const id = 'typing-' + Date.now();
+    const msgDiv = document.createElement('div');
+    msgDiv.className = 'message ai';
+    msgDiv.id = id;
+    msgDiv.innerHTML = '<div class="avatar ai">⚜</div><div class="bubble typing"><span></span><span></span><span></span></div>';
+    chatArea.appendChild(msgDiv);
+    chatArea.scrollTop = chatArea.scrollHeight;
+    return id;
+}
+function removeTyping(id) { const el = document.getElementById(id); if (el) el.remove(); }
+function processCommand(msg) {
+    const m = msg.toUpperCase();
+    if (m.includes('ESTRATEGISTA')) return 'Entendido. O Estrategista está pronto para receber o briefing e mapear prioridades em blocos de 15 minutos.';
+    if (m.includes('PRODUTOR')) return 'Recebido. O Produtor aguarda suas diretrizes para roteiros, copies e escrita dos seus livros.';
+    if (m.includes('FINANCEIRO')) return 'Anotado. O Financeiro está analisando os parâmetros para ações práticas de renda passiva.';
+    if (m.includes('JURÍDICO')) return 'Ciente. O Jurídico está revisando a questão com base na legislação brasileira e no seu contexto de servidor público.';
+    if (m.includes('AFILIADO')) return 'OK. O AfiliadosPro está pronto para selecionar produtos éticos e gerar textos de divulgação.';
+    if (m.includes('ADS') || m.includes('ACADÊMICO') || m.includes('CÓDIGO') || m.includes('PROGRAMAÇÃO')) return 'Perfeito. O módulo ADS Acadêmico está ativo. Podemos revisar lógica, algoritmos, banco de dados ou qualquer dúvida da sua EAD. Qual é o foco?';
+    if (m.includes('MENTOR')) return 'Compreendido. O Mentor está pronto para alinhar reflexões sobre fé, família e propósito.';
+    if (m.includes('SABER') || m.includes('CONHECIMENTO')) return 'Anotado. A Enciclopédia Global está sendo consultada para trazer a resposta mais precisa.';
+    if (m.includes('ANDROID') || m.includes('APP') || m.includes('APLICATIVO')) return 'Ordem registrada. O Estúdio Android foi acionado. Como seu construtor e desenvolvedor oficial de apps, estou pronto para o briefing. Quais são os requisitos?';
+    if (m.includes('BRIEFING') || m.includes('DIRETRIZ') || m.includes('APRENDER')) return 'Briefing em modo de recepção. Pode detalhar os parâmetros. O sistema está pronto para alinhar o contexto e aplicar em todos os ambientes sincronizados.';
+    if (m.includes('STATUS') || m.includes('SISTEMA')) return 'Sistema 100% operacional. Gateway estável, 9 agentes em standby e Princípio USB ativo. Tudo sob controle.';
+    if (m.includes('OLÁ') || m.includes('OI')) return 'Olá, Elias. Tudo pronto por aqui. Qual é a prioridade estratégica agora?';
+    return 'Solicitação registrada: "' + msg + '". Processando com base nas diretrizes atuais do ecossistema.';
+}
+</script>
+</body>
+</html>

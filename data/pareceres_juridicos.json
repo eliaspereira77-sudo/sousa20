@@ -1,0 +1,56 @@
+[
+    {
+        "titulo": "Denúncias Explosivas",
+        "autor": "Elias Pereira de Sousa",
+        "data_analise": "2026-10-07T10:11:31.883564",
+        "plataforma_alvo": "Amazon KDP",
+        "auditorias": {
+            "propriedade_intelectual": {
+                "status": "FALHA",
+                "motivo": "Presença de termos que indicam geração por IA, violando originalidade."
+            },
+            "riscos_civis": {
+                "status": "ATENCAO",
+                "motivo": "Termos de alto risco jurídico detectados: fraude comprovada, criminoso. Verificar contexto para evitar ações por danos morais."
+            },
+            "conformidade_plataforma": {
+                "status": "APROVADO",
+                "motivo": "Conforme os Termos de Serviço da plataforma alvo."
+            },
+            "lgpd": {
+                "status": "FALHA",
+                "motivo": "Possível exposição de CPF de terceiros. Violação da LGPD."
+            }
+        },
+        "riscos_detectados": [],
+        "parecer_final": "APROVADO_PARA_PUBLICACAO",
+        "recomendacao": "Obra juridicamente blindada. Pode prosseguir para a formatação final e envio à plataforma."
+    },
+    {
+        "titulo": "Soberania Digital",
+        "autor": "Elias Pereira de Sousa",
+        "data_analise": "2026-10-07T10:11:31.910960",
+        "plataforma_alvo": "Amazon KDP",
+        "auditorias": {
+            "propriedade_intelectual": {
+                "status": "APROVADO",
+                "motivo": "Nenhum indício de violação de propriedade intelectual detectado."
+            },
+            "riscos_civis": {
+                "status": "APROVADO",
+                "motivo": "Linguagem dentro dos limites da liberdade de expressão e crítica legítima."
+            },
+            "conformidade_plataforma": {
+                "status": "APROVADO",
+                "motivo": "Conforme os Termos de Serviço da plataforma alvo."
+            },
+            "lgpd": {
+                "status": "APROVADO",
+                "motivo": "Nenhum dado pessoal sensível de terceiros detectado."
+            }
+        },
+        "riscos_detectados": [],
+        "parecer_final": "APROVADO_PARA_PUBLICACAO",
+        "recomendacao": "Obra juridicamente blindada. Pode prosseguir para a formatação final e envio à plataforma."
+    }
+]

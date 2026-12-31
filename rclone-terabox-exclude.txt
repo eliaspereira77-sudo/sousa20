@@ -1,0 +1,9 @@
+﻿# SOUSA 2.0: Regras de Exclusão para TeraBox (Agente Jurídico)
+**SOUSA_COFRE_CHAVES.json
+**SOUSA_MEMORIA_DNA.json
+**.env
+**.pem
+**.key
+**node_modules/**
+**.venv/**
+**__pycache__/**

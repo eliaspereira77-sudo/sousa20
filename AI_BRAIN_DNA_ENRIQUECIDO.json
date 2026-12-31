@@ -1,0 +1,28 @@
+﻿{
+    "atualizado_em":  "2026-11-29 06:34:15",
+    "fundador":  "Elias Pereira de Sousa",
+    "nucleo":  "AI BRAIN - SOUSA 2.0",
+    "modo_operacao":  "Acréscimo incremental (Lei SSOT - Zero Sobrescrita)",
+    "novo_no_cultural":  {
+                             "autor":  "Zé Geraldo",
+                             "titulo":  "Como Diria Dylan",
+                             "vetores_cognitivos":  [
+                                                        "De 8 a 80 anos: empatia intergeracional e simplicidade radical nas interfaces",
+                                                        "Autoria própria: soberania técnica (Regra 0800) sem depender de falsos líderes",
+                                                        "Mente acima da força bruta: inteligência arquitetural SSOT \u003c= 350 linhas"
+                                                    ],
+                             "essencia":  "Filosofia, vivência e poesia"
+                         },
+    "acervo_base_preservado":  [
+                                   "O Caminho das Sutilezas",
+                                   "A Arte da Guerra",
+                                   "Como Fazer Amigos e Influenciar Pessoas",
+                                   "Como se Tornar uma Pessoa de Influência",
+                                   "Pai Rico, Pai Pobre",
+                                   "O Homem Mais Rico da Babilônia",
+                                   "Pense e Enriqueça",
+                                   "As 48 Leis do Poder",
+                                   "O Segredo",
+                                   "O Príncipe"
+                               ]
+}

@@ -1,0 +1,59 @@
+﻿{
+    "timestamp":  "2026-10-04T16:11:48",
+    "visao_interna":  {
+                          "capacidades_registradas":  [
+
+                                                      ],
+                          "identidade":  {
+                                             "data_criacao":  null,
+                                             "fundador":  "Elias Pereira de Sousa",
+                                             "versao":  "2.0.0-OMEGA-CONSOLIDADA"
+                                         },
+                          "estado_atual":  {
+                                               "total_arquivos_integrados":  146,
+                                               "ultima_varredura":  "2026-10-04T15:47:25.327758",
+                                               "total_eventos_evolucao":  146
+                                           },
+                          "agentes_ativos":  [
+                                                 {
+                                                     "status":  "OPERACIONAL",
+                                                     "nome":  "agente_mecanico_faxineiro",
+                                                     "versao":  "2.0 (Precisão Cirúrgica)"
+                                                 }
+                                             ],
+                          "protocolos_operacionais":  [
+
+                                                      ]
+                      },
+    "indice_consciencia_3d":  {
+                                  "altura":  100,
+                                  "score_total":  64,
+                                  "largura":  100,
+                                  "profundidade":  10
+                              },
+    "visao_externa":  {
+                          "integracoes_ativas":  {
+                                                     "google_drive":  true,
+                                                     "python_disponivel":  true,
+                                                     "ffmpeg_disponivel":  true,
+                                                     "rclone_configurado":  true
+                                                 },
+                          "sistema_operacional":  {
+                                                      "computador":  "DESKTOP-MQDG3GM",
+                                                      "usuario":  "Dionisio Lima",
+                                                      "nome":  "Windows_NT",
+                                                      "arquitetura":  "AMD64",
+                                                      "versao":  "Microsoft Windows NT 10.0.26100.0"
+                                                  },
+                          "rede":  {
+                                       "conectividade":  true,
+                                       "dns_primario":  null,
+                                       "ip_externo":  "131.196.122.13"
+                                   },
+                          "hardware":  {
+                                           "memoria_total_gb":  7.89,
+                                           "processador":  "Intel64 Family 6 Model 42 Stepping 7, GenuineIntel",
+                                           "disco_livre_gb":  121.15
+                                       }
+                      }
+}

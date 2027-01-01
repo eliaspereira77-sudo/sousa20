@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOUSA 2.0 - Ponte Espelho</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;padding:20px}
+a{color:#38bdf8} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px}
+.http{font-weight:700;color:#fbbf24}.ok{color:#34d399}pre{white-space:pre-wrap;word-break:break-word;background:#020617;padding:10px;border-radius:8px;max-height:320px;overflow:auto;font-size:12px}
+button{background:#0284c7;color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:700}
+li{margin:8px 0}.muted{color:#94a3b8}
+</style>
+</head>
+<body>
+<h1>🪞 Ponte Espelho SOUSA 2.0 &lt;-&gt; Antigravity</h1>
+<p>SSOT/0800: <a href="https://github.com/eliaspereira77-sudo/sousa20/tree/main">eliaspereira77-sudo/sousa20 (main)</a> · Somente leitura via GET público · Sem zip, sem apagar, sem alterar HANDOFF/telemetry.</p>
+<p><a href="./">← Oficina</a> · <a href="https://github.com/eliaspereira77-sudo/sousa20/blob/main/HANDOFF_OFICINA_ADS.json">HANDOFF no GitHub</a> · <a href="https://github.com/eliaspereira77-sudo/sousa20/blob/main/telemetry.json">telemetry no GitHub</a> · <a href="https://github.com/eliaspereira77-sudo/sousa20/commits/main">Commits no GitHub</a></p>
+<p><button id="refresh" type="button">Atualizar espelho</button> <span class="muted" id="when">carregando…</span></p>
+<div class="grid">
+<section class="card"><h2>HANDOFF</h2><p class="http" id="h-http">HTTP …</p><div id="h-body">carregando…</div><details><summary>JSON bruto</summary><pre id="h-raw"></pre></details></section>
+<section class="card"><h2>Telemetry</h2><p class="http" id="t-http">HTTP …</p><div id="t-body">carregando…</div><details><summary>JSON bruto</summary><pre id="t-raw"></pre></details></section>
+<section class="card"><h2>Commits (main)</h2><p class="http" id="c-http">HTTP …</p><ul id="c-body"><li>carregando…</li></ul></section>
+</div>
+<script>
+const RAW='https://raw.githubusercontent.com/eliaspereira77-sudo/sousa20/main/';
+const API='https://api.github.com/repos/eliaspereira77-sudo/sousa20/commits?sha=main&per_page=5';
+function setHttp(id,status){const el=document.getElementById(id);el.textContent='HTTP '+status+(status===200?' ✅':' ⚠️');el.classList.toggle('ok',status===200);}
+function lines(id,pairs){const box=document.getElementById(id);box.textContent='';pairs.forEach(function(p){const d=document.createElement('div');const b=document.createElement('strong');b.textContent=p[0]+': ';d.appendChild(b);d.appendChild(document.createTextNode(String(p[1]==null?'—':p[1])));box.appendChild(d);});}
+async function getJson(url){const r=await fetch(url+(url.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});const text=await r.text();let data=null;try{data=JSON.parse(text);}catch(e){}return{status:r.status,data:data,text:text};}
+async function load(){
+ document.getElementById('when').textContent='lendo estado real…';
+ try{const h=await getJson(RAW+'HANDOFF_OFICINA_ADS.json');setHttp('h-http',h.status);document.getElementById('h-raw').textContent=h.text;
+  if(h.data)lines('h-body',[['status',h.data.status],['from',h.data.from],['to',h.data.to],['next_step',h.data.next_step],['updated_at',h.data.updated_at]]);}catch(e){setHttp('h-http','ERRO');document.getElementById('h-body').textContent=String(e);}
+ try{const t=await getJson(RAW+'telemetry.json');setHttp('t-http',t.status);document.getElementById('t-raw').textContent=t.text;
+  if(t.data)lines('t-body',[['status',t.data.status],['commit',t.data.commit],['timestamp',t.data.timestamp],['last_action',t.data.last_action],['next_step',t.data.next_step]]);}catch(e){setHttp('t-http','ERRO');document.getElementById('t-body').textContent=String(e);}
+ try{const c=await getJson(API);setHttp('c-http',c.status);const ul=document.getElementById('c-body');ul.textContent='';
+  (c.data||[]).forEach(function(item){const li=document.createElement('li');const a=document.createElement('a');a.href=item.html_url;a.textContent=item.sha.slice(0,7);li.appendChild(a);li.appendChild(document.createTextNode(' — '+item.commit.message.split('\n')[0]+' ('+item.commit.author.date+')'));ul.appendChild(li);});}catch(e){setHttp('c-http','ERRO');document.getElementById('c-body').textContent=String(e);}
+ document.getElementById('when').textContent='espelho lido em '+new Date().toLocaleString('pt-BR');
+}
+document.getElementById('refresh').addEventListener('click',load);
+load();
+</script>
+</body>
+</html>

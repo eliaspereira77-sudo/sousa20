@@ -52,6 +52,17 @@ const menu=document.getElementById("menu"),palco=document.getElementById("palco"
 let grupoAtual="";
 MODULOS.forEach(m=>{if(m[2]!==grupoAtual){grupoAtual=m[2];const g=document.createElement("div");g.className="grupo";g.textContent=grupoAtual;menu.appendChild(g);}
 const a=document.createElement("a");a.href="#/"+m[0];a.textContent=m[1];a.dataset.slug=m[0];menu.appendChild(a);});
+const RAW="https://raw.githubusercontent.com/eliaspereira77-sudo/sousa20/main/";
+const AG=[["SOUSA IA","SOUSA_2.0_PRODUCAO/SOUSA_Core.js"],["ADS","HANDOFF_OFICINA_ADS.json"]];
+AG.push(["Produtor","RODAR_PRODUTOR_AGORA.bat"],["Guardian","OpenManus/SOUSA_2.0_PRODUCAO/CAMPAIGN_GUARDIAN.js"]);
+AG.push(["SOUSAILEON","OpenManus/SOUSA_2.0_PRODUCAO/SOUSAILEON_COMMAND.js"],["Estrategista",null],["Mentor",null],["AfiliadosPro",null]);
+async function ligar(){const el=document.getElementById("conexoes");if(!el)return;
+let h="<strong>Conexoes reais 0800 GET publico</strong><br>";
+try{const r=await fetch("https://api.github.com/repos/eliaspereira77-sudo/sousa20/commits/main");const d=await r.json();
+h+="Telemetry GitHub HTTP "+r.status+" commit "+(d.sha||"").slice(0,7)+"<br>";}catch(e){h+="Telemetry sem resposta<br>";}
+for(const [n,p] of AG){if(!p){h+=n+": sem resposta (nao localizado)<br>";continue;}
+try{const r=await fetch(RAW+p);const t=await r.text();h+=n+": arquivo HTTP "+r.status+" "+t.length+" bytes; agente sem executor, sem resposta<br>";}catch(e){h+=n+": sem resposta<br>";}}
+el.innerHTML=h;}
 function render(){
 const slug=(location.hash.replace("#/","")||"palco-central");
 const m=MODULOS.find(x=>x[0]===slug)||MODULOS[0];
@@ -62,8 +73,8 @@ m[4].map(i=>"<li>"+i+"</li>").join("")+"</ul><p><strong>Rota:</strong> #/"+m[0]+
 "<div class='telemetria'><strong>Telemetria local</strong><br>Modulos: "+MODULOS.length+
 " | Rota atual: #/"+m[0]+" | Online: "+navigator.onLine+" | Hora: "+new Date().toLocaleString("pt-BR")+
 "<br>Preservados sem alteracao: ads_server.py (8765), HANDOFF_OFICINA_ADS.json e endpoints existentes."+
-"<br><br><button onclick='location.reload()'>Recarregar e retestar</button></div>";
-document.title="SOUSA 2.0 - "+m[1];}
+"<br><div id=conexoes>Testando...</div><br><button onclick='location.reload()'>Recarregar e retestar</button></div>";
+document.title="SOUSA 2.0 - "+m[1];ligar();}
 addEventListener("hashchange",render);render();
 </script>
 </body>

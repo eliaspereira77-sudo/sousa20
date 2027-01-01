@@ -32,9 +32,9 @@ async function getJson(url){const r=await fetch(url+(url.includes('?')?'&':'?')+
 async function load(){
  document.getElementById('when').textContent='lendo estado real…';
  try{const h=await getJson(RAW+'HANDOFF_OFICINA_ADS.json');setHttp('h-http',h.status);document.getElementById('h-raw').textContent=h.text;
-  if(h.data)lines('h-body',[['status',h.data.status],['from',h.data.from],['to',h.data.to],['next_step',h.data.next_step],['updated_at',h.data.updated_at]]);}catch(e){setHttp('h-http','ERRO');document.getElementById('h-body').textContent=String(e);}
+  if(h.data)lines('h-body',Object.entries(h.data).map(function(e){return[e[0],typeof e[1]==='object'?JSON.stringify(e[1]):e[1]];}));}catch(e){setHttp('h-http','ERRO');document.getElementById('h-body').textContent=String(e);}
  try{const t=await getJson(RAW+'telemetry.json');setHttp('t-http',t.status);document.getElementById('t-raw').textContent=t.text;
-  if(t.data)lines('t-body',[['status',t.data.status],['commit',t.data.commit],['timestamp',t.data.timestamp],['last_action',t.data.last_action],['next_step',t.data.next_step]]);}catch(e){setHttp('t-http','ERRO');document.getElementById('t-body').textContent=String(e);}
+  if(t.data)lines('t-body',Object.entries(t.data).map(function(e){return[e[0],typeof e[1]==='object'?JSON.stringify(e[1]):e[1]];}));}catch(e){setHttp('t-http','ERRO');document.getElementById('t-body').textContent=String(e);}
  try{const c=await getJson(API);setHttp('c-http',c.status);const ul=document.getElementById('c-body');ul.textContent='';
   (c.data||[]).forEach(function(item){const li=document.createElement('li');const a=document.createElement('a');a.href=item.html_url;a.textContent=item.sha.slice(0,7);li.appendChild(a);li.appendChild(document.createTextNode(' — '+item.commit.message.split('\n')[0]+' ('+item.commit.author.date+')'));ul.appendChild(li);});}catch(e){setHttp('c-http','ERRO');document.getElementById('c-body').textContent=String(e);}
  document.getElementById('when').textContent='espelho lido em '+new Date().toLocaleString('pt-BR');

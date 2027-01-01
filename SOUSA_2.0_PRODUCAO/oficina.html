@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOUSA 2.0 - Oficina</title>
+<style>
+:root{--branco:#FFFFFF;--azul:#0A1642;--ouro:#FFD700}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--azul);color:var(--branco)}
+header{padding:16px 20px;border-bottom:3px solid var(--ouro);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:0;color:var(--ouro);font-size:28px}main{display:grid;grid-template-columns:290px 1fr;min-height:calc(100vh - 78px)}
+nav{padding:14px;border-right:1px solid var(--ouro)}nav a{display:block;color:var(--branco);text-decoration:none;padding:8px 10px;border-radius:8px}
+nav a:hover,nav a.ativo{background:var(--ouro);color:var(--azul);font-weight:700}
+.grupo{color:var(--ouro);font-size:12px;letter-spacing:1px;margin:16px 0 6px;text-transform:uppercase}
+section{padding:24px}.cartao{background:var(--branco);color:var(--azul);border-radius:14px;padding:22px;max-width:900px}
+.cartao h2{margin-top:0}.selo{display:inline-block;background:var(--azul);color:var(--ouro);padding:4px 10px;border-radius:99px;font-size:13px}
+li{margin:8px 0}.telemetria{margin-top:18px;border:2px solid var(--ouro);border-radius:12px;padding:14px;max-width:900px}
+button{background:var(--ouro);color:var(--azul);border:0;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
+@media(max-width:760px){main{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--ouro)}}
+</style>
+</head>
+<body>
+<header><h1>SOUSA 2.0</h1><span>Oficina navegavel - caminho B, sem publicar por cima</span></header>
+<main><nav id="menu" aria-label="Modulos"></nav><section id="palco" aria-live="polite"></section></main>
+<script>
+const MODULOS=[
+["palco-central","Palco Central Livre","Comando","Escritorio central da oficina: visao geral, fila de demandas e comando de agentes.",["Ver modulos ligados","Acompanhar fila de demandas","Registrar proxima acao"]],
+["sousa-ia","SOUSA IA","Comando & Inteligencia","Assistente central do ecossistema SOUSA para comandar agentes e organizar tarefas.",["Comandar agentes","Resumir demandas","Priorizar proximos passos"]],
+["barramento-usb","Barramento USB 11 IAs","Comando & Inteligencia","Mapa das 11 IAs do barramento e do papel de cada uma no ecossistema.",["Listar IAs","Ver funcao de cada IA","Verificar disponibilidade"]],
+["cineforge","CineForge - Viajante","Comando & Inteligencia","Producao audiovisual: roteiro, cenas e montagem de videos do projeto Viajante.",["Roteiros","Cenas","Montagem"]],
+["ai-brain","AI Brain & Conselho 3D","Comando & Inteligencia","Conselho de agentes e visao do cerebro central da oficina.",["Conselho de agentes","Decisoes","Memoria central"]],
+["intencao-fundador","Intencao do Fundador","Comando & Inteligencia","Diretrizes e intencao de Elias para o SOUSA 2.0.",["Diretrizes","Prioridades","Limites aprovados"]],
+["distribuicao","Distribuicao 4 Versoes","Comando & Inteligencia","As 4 versoes de distribuicao do SOUSA e seu estado.",["Versao desktop","Versao web","Versao movel e instalador"]],
+["chat-terminal","Chat & Terminal IA","Comando & Inteligencia","Conversa e terminal assistido para operar o ecossistema.",["Chat","Comandos","Historico de operacao"]],
+["voice-clone","Voice Clone Studio","Comando & Inteligencia","Estudio de voz: gravacoes, clones e narracoes.",["Gravacoes","Vozes","Narracoes"]],
+["sousa-computer","SOUSA Computer","Comando & Inteligencia","Computador SOUSA: arquivos, programas e automacoes locais.",["Arquivos","Programas","Automacoes"]],
+["robo-sousaileon","Robo SOUSAILEON","Comando & Inteligencia","Robo do ecossistema: estado, tarefas e sensores.",["Estado do robo","Tarefas","Sensores"]],
+["demandas-ops","Demandas & OPs","Operacoes & Engenharia","Fila de demandas e ordens de producao da oficina.",["Demandas abertas","Ordens de producao","Prazos"]],
+["app-industrial","App Unico Industrial","Operacoes & Engenharia","Aplicativo unico para a operacao industrial.",["Operacao","Registros","Relatorios"]],
+["redes-marketplace","Redes & Marketplace","Operacoes & Engenharia","Redes sociais e marketplace: canais, anuncios e vendas.",["Canais","Anuncios","Vendas"]],
+["dashboard","Dashboard Analitico","Operacoes & Engenharia","Indicadores da oficina e do ecossistema.",["Indicadores","Graficos","Alertas"]],
+["gemeo-digital","Gemeo Digital 3D","Operacoes & Engenharia","Gemeo digital da oficina em 3D.",["Modelo 3D","Sensores","Simulacoes"]],
+["fabrica-meta-builder","Fabrica Meta-Builder","Operacoes & Engenharia","Fabrica de construcao de modulos e pecas do SOUSA.",["Pecas","Modulos","Publicacoes internas"]],
+["matriz-excelencia","Matriz de Excelencia","Operacoes & Engenharia","Criterios de qualidade e excelencia dos modulos.",["Criterios","Avaliacoes","Melhorias"]],
+["google-drive","Google Drive V2","Nuvem & Integracoes","Arquivos do ecossistema no Google Drive.",["Pastas","Backups","Sincronizacao"]],
+["termux-openclaw","Termux, CLI & OpenClaw","Nuvem & Integracoes","Terminal movel e automacoes de linha de comando.",["Termux","CLI","OpenClaw"]],
+["rede-especialistas","Rede de Especialistas","Nuvem & Integracoes","Especialistas e agentes disponiveis para tarefas.",["Especialistas","Agentes","Escalas"]],
+["diagnostico-testes","Diagnostico & Testes","Nuvem & Integracoes","Diagnostico e testes dos modulos da oficina.",["Testes","Falhas","Correcoes"]],
+["configuracoes-cloud","Configuracoes Cloud","Nuvem & Integracoes","Configuracoes de nuvem, hospedagem e integracoes.",["Hospedagem","Integracoes","Permissoes"]]
+];
+const menu=document.getElementById("menu"),palco=document.getElementById("palco");
+let grupoAtual="";
+MODULOS.forEach(m=>{if(m[2]!==grupoAtual){grupoAtual=m[2];const g=document.createElement("div");g.className="grupo";g.textContent=grupoAtual;menu.appendChild(g);}
+const a=document.createElement("a");a.href="#/"+m[0];a.textContent=m[1];a.dataset.slug=m[0];menu.appendChild(a);});
+function render(){
+const slug=(location.hash.replace("#/","")||"palco-central");
+const m=MODULOS.find(x=>x[0]===slug)||MODULOS[0];
+document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("ativo",a.dataset.slug===m[0]));
+palco.innerHTML="<div class='cartao'><span class='selo'>"+m[2]+"</span><h2>"+m[1]+"</h2><p>"+m[3]+"</p>"+
+"<p><strong>Estado:</strong> ligado com conteudo local minimo; servicos externos nao sao chamados nesta pagina.</p><ul>"+
+m[4].map(i=>"<li>"+i+"</li>").join("")+"</ul><p><strong>Rota:</strong> #/"+m[0]+"</p></div>"+
+"<div class='telemetria'><strong>Telemetria local</strong><br>Modulos: "+MODULOS.length+
+" | Rota atual: #/"+m[0]+" | Online: "+navigator.onLine+" | Hora: "+new Date().toLocaleString("pt-BR")+
+"<br>Preservados sem alteracao: ads_server.py (8765), HANDOFF_OFICINA_ADS.json e endpoints existentes."+
+"<br><br><button onclick='location.reload()'>Recarregar e retestar</button></div>";
+document.title="SOUSA 2.0 - "+m[1];}
+addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>

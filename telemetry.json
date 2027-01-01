@@ -1,0 +1,37 @@
+{
+  "repo_canonico": "eliaspereira77-sudo/sousa20",
+  "branch": "main",
+  "gerado_em": "2027-01-01",
+  "quem_comanda": "Elias",
+  "gate": "AUTORIZADO_POR_ELIAS",
+  "handoff_canonico": "HANDOFF_OFICINA_ADS.json",
+  "telemetry_canonico": "telemetry.json",
+  "trava_execucao": {
+    "ativa": true,
+    "permitido": {"maquina": "DESKTOP-MQDG3GM", "agente": "AGENTE_ADS"},
+    "proibido": [
+      {"maquina": "DESKTOP-IP1D828"},
+      {"agente": "AGENTE_PRODUTOR"},
+      {"agente": "SOUSAILEON"}
+    ],
+    "regra": "Somente DESKTOP-MQDG3GM/AGENTE_ADS pode executar; DESKTOP-IP1D828, AGENTE_PRODUTOR e SOUSAILEON estao proibidos."
+  },
+  "task_003": {
+    "status": "PENDENTE",
+    "intacta": true,
+    "evidencia_inventada": false,
+    "evidencia_execucao_local": null,
+    "observacao": "Nenhuma evidencia de execucao local foi registrada nesta auditoria."
+  },
+  "auditoria": {
+    "handoff_atualizado_in_place": true,
+    "handoff_unico_caminho_canonico": true,
+    "duplicidade": false,
+    "legado_apagado": false,
+    "zip": false,
+    "deploy_externo": false,
+    "telemetry_separado": true,
+    "limite_linhas_telemetry": 350
+  },
+  "proximo_passo": "AGENTE_ADS em DESKTOP-MQDG3GM executar TASK-003 e devolver evidencia real; ate la permanece PENDENTE."
+}

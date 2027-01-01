@@ -3,6 +3,29 @@
   "branch": "main",
   "quem_comanda": "Elias",
   "estado": "LIBERADA_PARA_EXECUCAO",
+  "caminho_canonico": "HANDOFF_OFICINA_ADS.json",
+  "telemetry_canonico": "telemetry.json",
+  "trava_execucao": {
+    "ativa": true,
+    "permitido": {"maquina": "DESKTOP-MQDG3GM", "agente": "AGENTE_ADS"},
+    "proibido": [
+      {"maquina": "DESKTOP-IP1D828"},
+      {"agente": "AGENTE_PRODUTOR"},
+      {"agente": "SOUSAILEON"}
+    ],
+    "regra": "Somente DESKTOP-MQDG3GM/AGENTE_ADS pode executar; DESKTOP-IP1D828, AGENTE_PRODUTOR e SOUSAILEON estao proibidos. Qualquer outro executor deve parar sem executar."
+  },
+  "auditoria_pendencias": {
+    "atualizado_em": "2027-01-01",
+    "gate": "AUTORIZADO_POR_ELIAS",
+    "handoff_unico": true,
+    "duplicidade": false,
+    "legado_apagado": false,
+    "zip": false,
+    "deploy_externo": false,
+    "task_003": "PENDENTE_INTACTA_SEM_EVIDENCIA_INVENTADA",
+    "proximo_passo": "AGENTE_ADS em DESKTOP-MQDG3GM executar TASK-003 e devolver evidencia real; ate la permanece PENDENTE."
+  },
   "tarefa_pendente": {
     "id": "TASK-003",
     "status": "PENDENTE",
@@ -37,10 +60,6 @@
       "push": "a preencher com a confirmacao do push",
       "resposta_literal": "a preencher com a resposta literal obtida na execucao, incluindo AWAITING_OK na ordem de apagar"
     }
-  }
-,
+  },
   "correcao_prova_ads": "prova so com valores reais medidos na hora; proibido placeholder hash, size 0, pid 0, artefato errado; TASK-003 ja provada a3484c5 AWAITING_OK nao refazer"
 }
-
-
-
